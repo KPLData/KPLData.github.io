@@ -1,0 +1,773 @@
+{
+  "lp:YANG": {
+    "avatar_url": "/assets/player-portraits/yang.png",
+    "current_name": "Yang"
+  },
+  "lp:ChenGui": {
+    "avatar_url": "https://static.wanplus.cn/data/kog/player/26426_mid.png"
+  },
+  "lp:LaoShuai": {
+    "avatar_url": "/assets/player-portraits/laoshuai.png"
+  },
+  "lp:WuHen": {
+    "avatar_url": "/assets/player-portraits/wanplus-26430.png"
+  },
+  "lp:FatPier": {
+    "avatar_url": "/assets/player-portraits/wanplus-26471.png"
+  },
+  "lp:LuoMu": {
+    "avatar_url": "/assets/player-portraits/wanplus-26496.png"
+  },
+  "lp:Vow": {
+    "avatar_url": "/assets/player-portraits/wanplus-26474.png",
+    "current_name": "怼怼"
+  },
+  "lp:7Kill": {
+    "avatar_url": "/assets/player-portraits/wanplus-26375.png"
+  },
+  "lp:Evd": {
+    "avatar_url": "/assets/player-portraits/wanplus-26422.png"
+  },
+  "lp:Ache": {
+    "avatar_url": "/assets/player-portraits/wanplus-26467.png"
+  },
+  "lp:770": {
+    "avatar_url": "/assets/player-portraits/wanplus-30215.png"
+  },
+  "lp:Wanna": {
+    "avatar_url": "/assets/player-portraits/wanplus-26475.png"
+  },
+  "lp:AT": {
+    "avatar_url": "/assets/player-portraits/wanplus-26376.png"
+  },
+  "lp:Drift": {
+    "avatar_url": "/assets/player-portraits/wanplus-28951.png",
+    "current_name": "随风"
+  },
+  "lp:Knight": {
+    "avatar_url": "/assets/player-portraits/wanplus-26378.png",
+    "current_name": "Knight"
+  },
+  "lp:Allure": {
+    "avatar_url": "/assets/player-portraits/wanplus-26478.png"
+  },
+  "lp:Jichi": {
+    "avatar_url": "/assets/player-portraits/wanplus-26420.png"
+  },
+  "lp:Lanbo": {
+    "avatar_url": "/assets/player-portraits/wanplus-26396.png",
+    "current_name": "兰博"
+  },
+  "lp:XingC": {
+    "avatar_url": "/assets/player-portraits/wanplus-28921.png"
+  },
+  "lp:XinZui": {
+    "avatar_url": "/assets/player-portraits/wanplus-28133.png"
+  },
+  "lp:XiaoZhu": {
+    "avatar_url": "/assets/player-portraits/wanplus-26346.png"
+  },
+  "lp:SHOU": {
+    "avatar_url": "/assets/player-portraits/wanplus-28103.png"
+  },
+  "lp:XiaoJian": {
+    "avatar_url": "/assets/player-portraits/wanplus-28100.png",
+    "current_name": "小剑"
+  },
+  "lp:Snow": {
+    "avatar_url": "/assets/player-portraits/wanplus-28946.png"
+  },
+  "lp:Crime": {
+    "avatar_url": "/assets/player-portraits/wanplus-26410.png"
+  },
+  "lp:994": {
+    "avatar_url": "/assets/player-portraits/wanplus-34499.png"
+  },
+  "lp:Huang Chao": {
+    "avatar_url": "/assets/player-portraits/wanplus-26893.png",
+    "current_name": "黄大仙"
+  },
+  "lp:Yuqiu": {
+    "avatar_url": "/assets/player-portraits/wanplus-26431.png"
+  },
+  "lp:Fangz": {
+    "avatar_url": "/assets/player-portraits/wanplus-26481.png",
+    "current_name": "放纵"
+  },
+  "lp:PoSui": {
+    "avatar_url": "/assets/player-portraits/wanplus-30264.png"
+  },
+  "lp:Chengzhi": {
+    "avatar_url": "/assets/player-portraits/wanplus-26895.png",
+    "current_name": "橙汁"
+  },
+  "lp:Tattoo": {
+    "avatar_url": "/assets/player-portraits/wanplus-26901.png"
+  },
+  "lp:Lanxi": {
+    "avatar_url": "/assets/player-portraits/wanplus-26354.png"
+  },
+  "lp:Song": {
+    "avatar_url": "/assets/player-portraits/wanplus-30804.png",
+    "current_name": "Song"
+  },
+  "lp:Orange": {
+    "avatar_url": "/assets/player-portraits/wanplus-26357.png"
+  },
+  "lp:JuJu": {
+    "avatar_url": "/assets/player-portraits/wanplus-28097.png"
+  },
+  "lp:XIII": {
+    "avatar_url": "/assets/player-portraits/wanplus-30339.png"
+  },
+  "lp:GuoKe": {
+    "avatar_url": "/assets/player-portraits/wanplus-34489.png",
+    "current_name": "惜言"
+  },
+  "lp:LiuSu": {
+    "avatar_url": "/assets/player-portraits/wanplus-41118.png"
+  },
+  "lp:Quinn": {
+    "avatar_url": "/assets/player-portraits/wanplus-26366.png"
+  },
+  "lp:Tea": {
+    "avatar_url": "/assets/player-portraits/wanplus-27877.png",
+    "current_name": "茶"
+  },
+  "lp:Shadow (Chinese Player)": {
+    "avatar_url": "/assets/player-portraits/wanplus-26424.png"
+  },
+  "lp:ZiQi": {
+    "avatar_url": "/assets/player-portraits/wanplus-26456.png",
+    "current_name": "一笑"
+  },
+  "lp:Shennan": {
+    "avatar_url": "/assets/player-portraits/wanplus-26427.png",
+    "current_name": "神男"
+  },
+  "lp:Daoer": {
+    "avatar_url": "/assets/player-portraits/wanplus-34476.png",
+    "current_name": "道尔"
+  },
+  "lp:OoZ": {
+    "avatar_url": "/assets/player-portraits/wanplus-30809.png"
+  },
+  "lp:Rxy": {
+    "avatar_url": "/assets/player-portraits/wanplus-26359.png"
+  },
+  "lp:Summer (Chinese Player)": {
+    "avatar_url": "/assets/player-portraits/wanplus-26421.png"
+  },
+  "lp:XiaoYao": {
+    "avatar_url": "/assets/player-portraits/wanplus-34493.png",
+    "current_name": "逍遥"
+  },
+  "lp:AJie": {
+    "avatar_url": "/assets/player-portraits/wanplus-28142.png"
+  },
+  "lp:Jess": {
+    "avatar_url": "/assets/player-portraits/wanplus-26350.png",
+    "current_name": "杰斯"
+  },
+  "lp:QingLang": {
+    "avatar_url": "/assets/player-portraits/wanplus-30799.png"
+  },
+  "lp:Prince": {
+    "avatar_url": "/assets/player-portraits/wanplus-26417.png",
+    "current_name": "王子"
+  },
+  "lp:Anran": {
+    "avatar_url": "/assets/player-portraits/wanplus-26419.png",
+    "current_name": "安然"
+  },
+  "lp:SHuchu": {
+    "avatar_url": "/assets/player-portraits/wanplus-26399.png",
+    "current_name": "输出"
+  },
+  "lp:Kongshan": {
+    "avatar_url": "/assets/player-portraits/wanplus-26415.png",
+    "current_name": "空山"
+  },
+  "lp:JiangXiaoxiong": {
+    "avatar_url": "/assets/player-portraits/wanplus-26369.png",
+    "current_name": "江晓熊"
+  },
+  "lp:Ly": {
+    "avatar_url": "/assets/player-portraits/wanplus-34500.png",
+    "current_name": "Ly"
+  },
+  "lp:Huaqi": {
+    "avatar_url": "/assets/player-portraits/wanplus-26368.png",
+    "current_name": "花七"
+  },
+  "lp:Yuehen": {
+    "avatar_url": "/assets/player-portraits/wanplus-26413.png",
+    "current_name": "月痕"
+  },
+  "lp:Gugu": {
+    "avatar_url": "/assets/player-portraits/wanplus-36692.png",
+    "current_name": "沽沽"
+  },
+  "lp:Ku": {
+    "avatar_url": "/assets/player-portraits/wanplus-26383.png"
+  },
+  "lp:Final": {
+    "avatar_url": "/assets/player-portraits/wanplus-26374.png"
+  },
+  "lp:GuiMi": {
+    "avatar_url": "/assets/player-portraits/wanplus-26476.png"
+  },
+  "lp:Yusheng": {
+    "avatar_url": "/assets/player-portraits/wanplus-26370.png",
+    "current_name": "余生"
+  },
+  "lp:Redeem": {
+    "avatar_url": "/assets/player-portraits/wanplus-36699.png"
+  },
+  "lp:PJJ": {
+    "avatar_url": "/assets/player-portraits/wanplus-26468.png"
+  },
+  "lp:Yuqing": {
+    "avatar_url": "/assets/player-portraits/wanplus-26472.png",
+    "current_name": "淤青"
+  },
+  "lp:Achu": {
+    "avatar_url": "/assets/player-portraits/wanplus-26465.png"
+  },
+  "lp:Chuyong": {
+    "avatar_url": "/assets/player-portraits/wanplus-28924.png",
+    "current_name": "初拥"
+  },
+  "lp:Zhijian": {
+    "avatar_url": "/assets/player-portraits/wanplus-26362.png",
+    "current_name": "Tiny"
+  },
+  "lp:Tommy": {
+    "avatar_url": "/assets/player-portraits/wanplus-26892.png"
+  },
+  "lp:XiaMo": {
+    "avatar_url": "/assets/player-portraits/wanplus-26423.png"
+  },
+  "lp:Bainian": {
+    "avatar_url": "/assets/player-portraits/wanplus-26402.png",
+    "current_name": "百年"
+  },
+  "lp:Ares": {
+    "avatar_url": "/assets/player-portraits/wanplus-26363.png"
+  },
+  "lp:LYU": {
+    "avatar_url": "/assets/player-portraits/wanplus-28917.png"
+  },
+  "wp:26359": {
+    "avatar_url": "/assets/player-portraits/wanplus-26359.png"
+  },
+  "lp:XiaTian": {
+    "avatar_url": "/assets/player-portraits/wanplus-26495.png"
+  },
+  "lp:XiaoFei": {
+    "avatar_url": "/assets/player-portraits/wanplus-28923.png",
+    "current_name": "小飞"
+  },
+  "lp:Ergou": {
+    "avatar_url": "/assets/player-portraits/wanplus-26428.png"
+  },
+  "lp:Imp": {
+    "avatar_url": "/assets/player-portraits/wanplus-26498.png"
+  },
+  "lp:NccCc": {
+    "avatar_url": "/assets/player-portraits/wanplus-27037.png",
+    "current_name": "NccCc"
+  },
+  "lp:TianMing": {
+    "avatar_url": "/assets/player-portraits/wanplus-26494.png",
+    "current_name": "天明"
+  },
+  "lp:WenXu": {
+    "avatar_url": "/assets/player-portraits/wanplus-34504.png",
+    "current_name": "DogRan"
+  },
+  "lp:Xuanze": {
+    "avatar_url": "/assets/player-portraits/wanplus-36696.png"
+  },
+  "lp:Dawn": {
+    "avatar_url": "/assets/player-portraits/wanplus-26494.png"
+  },
+  "lp:Lyr": {
+    "avatar_url": "/assets/player-portraits/wanplus-26473.png"
+  },
+  "lp:Zhipei": {
+    "avatar_url": "/assets/player-portraits/wanplus-36698.png",
+    "current_name": "支配"
+  },
+  "wp:27037": {
+    "avatar_url": "/assets/player-portraits/wanplus-27037.png"
+  },
+  "lp:JY": {
+    "avatar_url": "/assets/player-portraits/wanplus-34542.png"
+  },
+  "lp:Roar": {
+    "avatar_url": "/assets/player-portraits/wanplus-26380.png"
+  },
+  "lp:Xing": {
+    "avatar_url": "/assets/player-portraits/wanplus-36720.png"
+  },
+  "lp:WingGod": {
+    "avatar_url": "/assets/player-portraits/wanplus-26388.png",
+    "current_name": "翼神"
+  },
+  "lp:YIGod": {
+    "avatar_url": "/assets/player-portraits/wanplus-26894.png"
+  },
+  "lp:Acan": {
+    "avatar_url": "/assets/player-portraits/wanplus-26889.png",
+    "current_name": "阿灿"
+  },
+  "lp:AOLIN": {
+    "avatar_url": "/assets/player-portraits/wanplus-34540.png"
+  },
+  "lp:Sun": {
+    "avatar_url": "/assets/player-portraits/wanplus-26485.png"
+  },
+  "lp:Yellow": {
+    "avatar_url": "/assets/player-portraits/wanplus-26893.png"
+  },
+  "lp:启启": {
+    "avatar_url": "/assets/player-portraits/wanplus-26397.png"
+  },
+  "lp:Do": {
+    "avatar_url": "/assets/player-portraits/wanplus-35470.png"
+  },
+  "lp:Duoqing": {
+    "avatar_url": "/assets/player-portraits/wanplus-26897.png",
+    "current_name": "多情"
+  },
+  "lp:Glow": {
+    "avatar_url": "/assets/player-portraits/wanplus-37561.png"
+  },
+  "lp:HuangNian": {
+    "avatar_url": "/assets/player-portraits/wanplus-26400.png",
+    "current_name": "荒年"
+  },
+  "lp:Core": {
+    "avatar_url": "/assets/player-portraits/wanplus-34546.png"
+  },
+  "lp:Perfect": {
+    "avatar_url": "/assets/player-portraits/wanplus-26367.png",
+    "current_name": "完美"
+  },
+  "lp:Chu": {
+    "avatar_url": "/assets/player-portraits/wanplus-34541.png"
+  },
+  "lp:零度": {
+    "avatar_url": "/assets/player-portraits/wanplus-26401.png"
+  },
+  "nick:02ea6e1b01e9fc5220d0": {
+    "avatar_url": "/assets/player-portraits/wanplus-26363.png"
+  },
+  "lp:King (Chinese player)": {
+    "avatar_url": "/assets/player-portraits/wanplus-26364.png"
+  },
+  "lp:KuKu (Fan Chen)": {
+    "avatar_url": "/assets/player-portraits/wanplus-30333.png",
+    "current_name": "酷酷"
+  },
+  "nick:ec1bf2670a04bedafe0d": {
+    "avatar_url": "/assets/player-portraits/wanplus-26891.png"
+  },
+  "lp:Czer": {
+    "avatar_url": "/assets/player-portraits/wanplus-26469.png"
+  },
+  "lp:GuaiShou": {
+    "avatar_url": "/assets/player-portraits/wanplus-28131.png",
+    "current_name": "小怪兽"
+  },
+  "lp:Eleven": {
+    "avatar_url": "/assets/player-portraits/wanplus-41114.png"
+  },
+  "lp:Kyoung9": {
+    "avatar_url": "/assets/player-portraits/wanplus-37562.png"
+  },
+  "lp:Salem": {
+    "avatar_url": "/assets/player-portraits/wanplus-37563.png"
+  },
+  "lp:Horror": {
+    "avatar_url": "/assets/player-portraits/wanplus-34548.png"
+  },
+  "lp:LUIS": {
+    "avatar_url": "/assets/player-portraits/wanplus-34539.png"
+  },
+  "lp:RG": {
+    "avatar_url": "/assets/player-portraits/wanplus-34525.png"
+  },
+  "lp:浩然": {
+    "avatar_url": "/assets/player-portraits/wanplus-26416.png"
+  },
+  "lp:XingTian": {
+    "avatar_url": "/assets/player-portraits/wanplus-26461.png",
+    "current_name": "XX"
+  },
+  "lp:Colder": {
+    "avatar_url": "/assets/player-portraits/wanplus-26385.png"
+  },
+  "lp:Dad": {
+    "avatar_url": "/assets/player-portraits/wanplus-26386.png"
+  },
+  "lp:如歌": {
+    "avatar_url": "/assets/player-portraits/wanplus-26404.png"
+  },
+  "lp:Lingdou": {
+    "avatar_url": "/assets/player-portraits/wanplus-26896.png"
+  },
+  "lp:Easy": {
+    "avatar_url": "/assets/player-portraits/wanplus-26342.png"
+  },
+  "lp:Monkey": {
+    "avatar_url": "/assets/player-portraits/wanplus-28945.png"
+  },
+  "lp:Top": {
+    "avatar_url": "/assets/player-portraits/wanplus-36713.png"
+  },
+  "lp:耍赖": {
+    "avatar_url": "/assets/player-portraits/wanplus-26391.png"
+  },
+  "lp:超神哥": {
+    "avatar_url": "/assets/player-portraits/wanplus-26389.png"
+  },
+  "lp:Faishen": {
+    "avatar_url": "/assets/player-portraits/wanplus-28916.png"
+  },
+  "lp:MuSe": {
+    "avatar_url": "/assets/player-portraits/wanplus-40514.png",
+    "current_name": "暮色"
+  },
+  "lp:Xiao Sa": {
+    "avatar_url": "/assets/player-portraits/wanplus-26347.png"
+  },
+  "lp:Sweet": {
+    "avatar_url": "/assets/player-portraits/wanplus-34543.png"
+  },
+  "lp:YK": {
+    "avatar_url": "/assets/player-portraits/wanplus-34547.png"
+  },
+  "nick:db832dbce33d966bfea5": {
+    "avatar_url": "/assets/player-portraits/wanplus-26418.png"
+  },
+  "lp:Nuonian": {
+    "avatar_url": "/assets/player-portraits/wanplus-36710.png",
+    "current_name": "诺念"
+  },
+  "nick:6b23c0d5f35d1b11f9b6": {
+    "avatar_url": "/assets/player-portraits/wanplus-26341.png"
+  },
+  "wp:26452": {
+    "avatar_url": "/assets/player-portraits/wanplus-26452.png"
+  },
+  "wp:26456": {
+    "avatar_url": "/assets/player-portraits/wanplus-26456.png"
+  },
+  "roster:2016:VG-HOW:Sud": {
+    "avatar_url": "/assets/player-portraits/wanplus-26343.png"
+  },
+  "lp:M": {
+    "avatar_url": "/assets/player-portraits/wanplus-28445.png"
+  },
+  "lp:NNice": {
+    "avatar_url": "/assets/player-portraits/wanplus-36708.png"
+  },
+  "lp:Story": {
+    "avatar_url": "/assets/player-portraits/wanplus-26381.png"
+  },
+  "lp:YQ": {
+    "avatar_url": "/assets/player-portraits/wanplus-28105.png"
+  },
+  "nick:c47d21c643c02c57d23e": {
+    "avatar_url": "/assets/player-portraits/wanplus-26390.png"
+  },
+  "lp:DuoCheng": {
+    "avatar_url": "/assets/player-portraits/wanplus-28944.png",
+    "current_name": "堕城"
+  },
+  "lp:Sakura": {
+    "avatar_url": "/assets/player-portraits/wanplus-26344.png"
+  },
+  "nick:d809e37162309e2389b3": {
+    "avatar_url": "/assets/player-portraits/wanplus-28918.png"
+  },
+  "wp:26498": {
+    "avatar_url": "/assets/player-portraits/wanplus-26498.png"
+  },
+  "nick:2f21ccb58c4228f519fd": {
+    "avatar_url": "/assets/player-portraits/wanplus-26349.png"
+  },
+  "lp:MM": {
+    "avatar_url": "/assets/player-portraits/wanplus-34520.png"
+  },
+  "nick:c80b041f5d1d11574f40": {
+    "avatar_url": "/assets/player-portraits/wanplus-26389.png"
+  },
+  "wp:28119": {
+    "avatar_url": "/assets/player-portraits/wanplus-28119.png"
+  },
+  "wp:28120": {
+    "avatar_url": "/assets/player-portraits/wanplus-28120.png"
+  },
+  "wp:28123": {
+    "avatar_url": "/assets/player-portraits/wanplus-28123.png"
+  },
+  "wp:28124": {
+    "avatar_url": "/assets/player-portraits/wanplus-28124.png"
+  },
+  "wp:28445": {
+    "avatar_url": "/assets/player-portraits/wanplus-28445.png"
+  },
+  "lp:9527": {
+    "avatar_url": "/assets/player-portraits/wanplus-26470.png"
+  },
+  "lp:Him": {
+    "avatar_url": "/assets/player-portraits/wanplus-38223.png"
+  },
+  "lp:TG": {
+    "avatar_url": "/assets/player-portraits/wanplus-26425.png"
+  },
+  "nick:6cb54a4a4ef4ddf64a9f": {
+    "avatar_url": "/assets/player-portraits/wanplus-26407.png"
+  },
+  "nick:ae506736a67ba7f29f0e": {
+    "avatar_url": "/assets/player-portraits/wanplus-26898.png"
+  },
+  "lp:Lan9": {
+    "avatar_url": "/assets/player-portraits/wanplus-34536.png"
+  },
+  "lp:ROY": {
+    "avatar_url": "/assets/player-portraits/wanplus-34538.png"
+  },
+  "lp:TianChunxue": {
+    "avatar_url": "/assets/player-portraits/wanplus-26365.png"
+  },
+  "nick:62b5ced7cdf72beedae0": {
+    "avatar_url": "/assets/player-portraits/wanplus-26412.png"
+  },
+  "wp:26465": {
+    "avatar_url": "/assets/player-portraits/wanplus-26465.png"
+  },
+  "wp:26467": {
+    "avatar_url": "/assets/player-portraits/wanplus-26467.png"
+  },
+  "lp:Chan": {
+    "avatar_url": "/assets/player-portraits/wanplus-34512.png"
+  },
+  "lp:Noth": {
+    "avatar_url": "/assets/player-portraits/wanplus-34514.png"
+  },
+  "lp:Rabbit_(Korean_Player)": {
+    "avatar_url": "/assets/player-portraits/wanplus-34515.png"
+  },
+  "lp:Xiaoz": {
+    "avatar_url": "/assets/player-portraits/wanplus-26353.png"
+  },
+  "wp:26343": {
+    "avatar_url": "/assets/player-portraits/wanplus-26343.png"
+  },
+  "wp:28144": {
+    "avatar_url": "/assets/player-portraits/wanplus-28144.png"
+  },
+  "lp:D": {
+    "avatar_url": "/assets/player-portraits/wanplus-34513.png"
+  },
+  "lp:Muyu": {
+    "avatar_url": "/assets/player-portraits/wanplus-34494.png"
+  },
+  "lp:chudong": {
+    "avatar_url": "/assets/player-portraits/wanplus-28101.png"
+  },
+  "nick:752a14b3f6a7f3e97b0f": {
+    "avatar_url": "/assets/player-portraits/wanplus-26429.png"
+  },
+  "lp:Sage": {
+    "avatar_url": "/assets/player-portraits/wanplus-37564.png"
+  },
+  "lp:噩梦": {
+    "avatar_url": "/assets/player-portraits/wanplus-26393.png"
+  },
+  "lp:花落": {
+    "avatar_url": "/assets/player-portraits/wanplus-26405.png"
+  },
+  "lp:BangBang": {
+    "avatar_url": "/assets/player-portraits/wanplus-34534.png"
+  },
+  "lp:Gus": {
+    "avatar_url": "/assets/player-portraits/wanplus-34531.png"
+  },
+  "lp:Lang": {
+    "avatar_url": "/assets/player-portraits/wanplus-34532.png"
+  },
+  "lp:RainDay": {
+    "avatar_url": "/assets/player-portraits/wanplus-34535.png"
+  },
+  "lp:UXen": {
+    "avatar_url": "/assets/player-portraits/wanplus-34533.png"
+  },
+  "nick:83dd2c0e272795aed004": {
+    "avatar_url": "/assets/player-portraits/wanplus-28906.png"
+  },
+  "lp:Assassin Dave": {
+    "avatar_url": "/assets/player-portraits/wanplus-34552.png"
+  },
+  "lp:BEE": {
+    "avatar_url": "/assets/player-portraits/wanplus-34526.png"
+  },
+  "lp:Beat": {
+    "avatar_url": "/assets/player-portraits/wanplus-26391.png"
+  },
+  "lp:GuoGuo": {
+    "avatar_url": "/assets/player-portraits/wanplus-30216.png"
+  },
+  "lp:HIM": {
+    "avatar_url": "/assets/player-portraits/wanplus-34528.png"
+  },
+  "lp:KC (Hong Konguese player)": {
+    "avatar_url": "/assets/player-portraits/wanplus-34524.png"
+  },
+  "lp:KzFox": {
+    "avatar_url": "/assets/player-portraits/wanplus-34551.png"
+  },
+  "lp:LZY": {
+    "avatar_url": "/assets/player-portraits/wanplus-34517.png"
+  },
+  "lp:Lin": {
+    "avatar_url": "/assets/player-portraits/wanplus-26394.png"
+  },
+  "lp:Miracle": {
+    "avatar_url": "/assets/player-portraits/wanplus-34519.png"
+  },
+  "lp:Neo": {
+    "avatar_url": "/assets/player-portraits/wanplus-34549.png"
+  },
+  "lp:Ray (Malaysian Player)": {
+    "avatar_url": "/assets/player-portraits/wanplus-34518.png"
+  },
+  "lp:WY": {
+    "avatar_url": "/assets/player-portraits/wanplus-34529.png"
+  },
+  "lp:XP": {
+    "avatar_url": "/assets/player-portraits/wanplus-34521.png"
+  },
+  "lp:boBo": {
+    "avatar_url": "/assets/player-portraits/wanplus-34550.png"
+  },
+  "lp:xTears": {
+    "avatar_url": "/assets/player-portraits/wanplus-34553.png"
+  },
+  "nick:1a22a7e86450e3e6ab6a": {
+    "avatar_url": "/assets/player-portraits/wanplus-36709.png"
+  },
+  "nick:75820ecdef3de41d8858": {
+    "avatar_url": "/assets/player-portraits/wanplus-26348.png"
+  },
+  "nick:a2bb34780af80cf92faf": {
+    "avatar_url": "/assets/player-portraits/wanplus-27239.png"
+  },
+  "nick:c2f4f2748af4e85cc9eb": {
+    "avatar_url": "/assets/player-portraits/wanplus-26387.png"
+  },
+  "lp:AHao": {
+    "avatar_url": "/assets/player-portraits/wanplus-26406.png"
+  },
+  "lp:BuFu": {
+    "avatar_url": "/assets/player-portraits/wanplus-34488.png"
+  },
+  "lp:LiLuo": {
+    "avatar_url": "/assets/player-portraits/wanplus-26479.png"
+  },
+  "lp:NiuNiu": {
+    "avatar_url": "/assets/player-portraits/wanplus-30268.png",
+    "current_name": "RX"
+  },
+  "lp:Xinghai": {
+    "avatar_url": "/assets/player-portraits/wanplus-36691.png"
+  },
+  "lp:Yubei": {
+    "avatar_url": "/assets/player-portraits/wanplus-30266.png"
+  },
+  "nick:259fabba0fc27a61755f": {
+    "avatar_url": "/assets/player-portraits/wanplus-34504.png"
+  },
+  "nick:538d7aadec30f1a6a305": {
+    "avatar_url": "/assets/player-portraits/wanplus-26353.png"
+  },
+  "nick:5c855330ecb57de6abb1": {
+    "avatar_url": "/assets/player-portraits/wanplus-26355.png"
+  },
+  "nick:72a3b73e1bc03529b5f8": {
+    "avatar_url": "/assets/player-portraits/wanplus-26373.png"
+  },
+  "nick:dc7563b8bbed2c929ed4": {
+    "avatar_url": "/assets/player-portraits/wanplus-26377.png"
+  },
+  "wp:28446": {
+    "avatar_url": "/assets/player-portraits/wanplus-28446.png"
+  },
+  "wp:26412": {
+    "avatar_url": "/assets/player-portraits/wanplus-26412.png"
+  },
+  "lp:Beckman": {
+    "avatar_url": "/assets/player-portraits/wanplus-26899.png",
+    "current_name": "BKM"
+  },
+  "lp:6.6": {
+    "avatar_url": "/assets/player-portraits/wanplus-28098.png"
+  },
+  "lp:Mojo": {
+    "avatar_url": "/assets/player-portraits/mojo.png",
+    "current_name": "Mojo"
+  },
+  "nick:c411c013aedfaaf5f422": {
+    "avatar_url": "/assets/player-portraits/wanplus-37860.png"
+  },
+  "lp:Wumian": {
+    "avatar_url": "/assets/player-portraits/wanplus-36705.png"
+  },
+  "nick:280549023cd6e301a117": {
+    "avatar_url": "/assets/player-portraits/wanplus-39261.png"
+  },
+  "nick:2f8267a89ad55e6b6ccc": {
+    "avatar_url": "/assets/player-portraits/wanplus-37884.png"
+  },
+  "nick:5a61aa6b834afa9a3f7c": {
+    "avatar_url": "/assets/player-portraits/wanplus-37863.png"
+  },
+  "lp:Zed": {
+    "avatar_url": "/assets/player-portraits/wanplus-36722.png"
+  },
+  "nick:d71aad2fcd83532cba1b": {
+    "avatar_url": "/assets/player-portraits/wanplus-37882.png"
+  },
+  "lp:SevenSummer": {
+    "avatar_url": "/assets/player-portraits/wanplus-34503.png",
+    "current_name": "七夏"
+  },
+  "nick:2797743573c2a41ef066": {
+    "avatar_url": "/assets/player-portraits/wanplus-38605.png"
+  },
+  "nick:be692ce0107d33ba2261": {
+    "avatar_url": "/assets/player-portraits/legacy-B55D06F690915809C40AF962152BE477.png"
+  },
+  "nick:3638c0e8a73d915dcc75": {
+    "avatar_url": "/assets/player-portraits/legacy-B9E6B6FFCA0BBA0CA6E6545799E4C83D.png"
+  },
+  "nick:227e4ae7821420601f56": {
+    "avatar_url": "/assets/player-portraits/legacy-07DA0ABB073DFD9BBEF79B4AA9C19AD9.png"
+  },
+  "lp:QiNian": {
+    "avatar_url": "/assets/player-portraits/legacy-B55D06F690915809C40AF962152BE477.png"
+  },
+  "lp:MengShen": {
+    "avatar_url": "/assets/player-portraits/legacy-B9E6B6FFCA0BBA0CA6E6545799E4C83D.png"
+  },
+  "lp:Qianxiao": {
+    "current_name": "浅笑"
+  },
+  "lp:Xiamo": {
+    "current_name": "夏末"
+  }
+}

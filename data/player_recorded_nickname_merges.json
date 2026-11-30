@@ -1,0 +1,395 @@
+{
+  "note": "Merge profile keys when the same exact recorded game nickname appears under both keys. Preserve source openids and former display names as searchable aliases. No cross-name match is newly inferred.",
+  "merges": [
+    {
+      "shared_name": "灵梦",
+      "alias_key": "B:10463",
+      "alias_name": "LMeng",
+      "canonical_key": "0AF35E9A9507940BE374612D954C23E1",
+      "canonical_name": "灵梦"
+    },
+    {
+      "shared_name": "乔兮",
+      "alias_key": "1168753797031314336",
+      "alias_name": "QiaoXi",
+      "canonical_key": "2D8E2E91721A5FB23C0A3F2542B02650",
+      "canonical_name": "乔兮",
+      "source_openid": "1168753797031314336"
+    },
+    {
+      "shared_name": "帆帆",
+      "alias_key": "12848560083047355387",
+      "alias_name": "Fan",
+      "canonical_key": "29F240524C1D1CD365DEF6C5FB3163D0",
+      "canonical_name": "帆帆",
+      "source_openid": "12848560083047355387"
+    },
+    {
+      "shared_name": "小胖",
+      "alias_key": "1592794910211462301",
+      "alias_name": "Pang",
+      "canonical_key": "32A60408B2D697ABC6F8F84919412C37",
+      "canonical_name": "小胖",
+      "source_openid": "1592794910211462301"
+    },
+    {
+      "shared_name": "星痕",
+      "alias_key": "16140979243791915950",
+      "alias_name": "XingHen",
+      "canonical_key": "9F13A5F29B96662F5C16147FB67AB955",
+      "canonical_name": "星痕",
+      "source_openid": "16140979243791915950"
+    },
+    {
+      "shared_name": "星宇",
+      "alias_key": "16600792657624278793",
+      "alias_name": "XingYu",
+      "canonical_key": "8B242820C3F35C0DEFB9F257D4020BC4",
+      "canonical_name": "星宇",
+      "source_openid": "16600792657624278793"
+    },
+    {
+      "shared_name": "久酷",
+      "alias_key": "2938502412967660980",
+      "alias_name": "JiuKu",
+      "canonical_key": "173D32D798D7CA169EB60BE1B0D4E4FB",
+      "canonical_name": "久酷",
+      "source_openid": "2938502412967660980"
+    },
+    {
+      "shared_name": "向鱼",
+      "alias_key": "17678962874122238815",
+      "alias_name": "Yu",
+      "canonical_key": "9D9BA884970D4843EBCBA67AE45DFB47",
+      "canonical_name": "向鱼",
+      "source_openid": "17678962874122238815"
+    },
+    {
+      "shared_name": "无畏",
+      "alias_key": "18195326128356871099",
+      "alias_name": "NoFear",
+      "canonical_key": "F95EE73A43207678BF73129A2717E243",
+      "canonical_name": "无畏",
+      "source_openid": "18195326128356871099"
+    },
+    {
+      "shared_name": "阿改",
+      "alias_key": "B:10502",
+      "alias_name": "Byshow",
+      "canonical_key": "1D9FE3C27E1D59E8DAC386A9962F0955",
+      "canonical_name": "阿改"
+    },
+    {
+      "shared_name": "九月",
+      "alias_key": "B:10465",
+      "alias_name": "Sep",
+      "canonical_key": "2A5E5F2CCBC300E9EE7466A31B075EBB",
+      "canonical_name": "九月"
+    },
+    {
+      "shared_name": "花卷",
+      "alias_key": "422974674650481365",
+      "alias_name": "HuaJuan",
+      "canonical_key": "72E2A6C9A3D10B063D0AC5FE559213DA",
+      "canonical_name": "花卷",
+      "source_openid": "422974674650481365"
+    },
+    {
+      "shared_name": "青枫",
+      "alias_key": "B:10503",
+      "alias_name": "Qfeng",
+      "canonical_key": "5E31B5644BB92B93CAE202FDBF8CCD5B",
+      "canonical_name": "青枫"
+    },
+    {
+      "shared_name": "笑影",
+      "alias_key": "6062226318345389604",
+      "alias_name": "XiaoYing",
+      "canonical_key": "6D24B00C1B9E76BCA81D5D7A01DEA2FB",
+      "canonical_name": "笑影",
+      "source_openid": "6062226318345389604"
+    },
+    {
+      "shared_name": "花海",
+      "alias_key": "lp:HuaHai",
+      "alias_name": "HuaHai",
+      "canonical_key": "6317ACA4810A9CE2501FA24B0050C02F",
+      "canonical_name": "花海"
+    },
+    {
+      "shared_name": "铃铛",
+      "alias_key": "668058736745682242",
+      "alias_name": "Bell",
+      "canonical_key": "E8256E30FDF534F373C3EE437A1E1C77",
+      "canonical_name": "铃铛",
+      "source_openid": "668058736745682242"
+    },
+    {
+      "shared_name": "子阳",
+      "alias_key": "B:10442",
+      "alias_name": "ZiYang",
+      "canonical_key": "6A3F17E8187CCCAB514B6BE9A8F7C209",
+      "canonical_name": "子阳"
+    },
+    {
+      "shared_name": "百兽",
+      "alias_key": "B:10501",
+      "alias_name": "GAI",
+      "canonical_key": "75F1305CE134654648696BDFCD536C54",
+      "canonical_name": "百兽"
+    },
+    {
+      "shared_name": "梓墨",
+      "alias_key": "8019374120610028045",
+      "alias_name": "ZiMo",
+      "canonical_key": "A4F5BBC8EF3DE26F0DB66A63C1DCC954",
+      "canonical_name": "梓墨",
+      "source_openid": "8019374120610028045"
+    },
+    {
+      "shared_name": "梦岚",
+      "alias_key": "B:10504",
+      "alias_name": "Peng",
+      "canonical_key": "891E14BB89089AB10610A3566750F687",
+      "canonical_name": "梦岚"
+    },
+    {
+      "shared_name": "koko",
+      "alias_key": "nick:de34ddf5af5bcbda0219",
+      "alias_name": "koko",
+      "canonical_key": "91C65C11C1BA16F63A59C4E571394E18",
+      "canonical_name": "KoKo"
+    },
+    {
+      "shared_name": "坦然",
+      "alias_key": "B:10444",
+      "alias_name": "TanRan",
+      "canonical_key": "98562D49FEF03808BFF786C0123E84AC",
+      "canonical_name": "坦然"
+    },
+    {
+      "shared_name": "暖阳",
+      "alias_key": "B:10454",
+      "alias_name": "NuanYang",
+      "canonical_key": "B61E31C87EB42BE852DEADE5273AB0DE",
+      "canonical_name": "暖阳"
+    },
+    {
+      "shared_name": "东方",
+      "alias_key": "B:10400",
+      "alias_name": "DFang",
+      "canonical_key": "C3A82D04CDFB4A94E6C702FD2122DFB5",
+      "canonical_name": "东方"
+    },
+    {
+      "shared_name": "易峥",
+      "alias_key": "B:10441",
+      "alias_name": "YiZ",
+      "canonical_key": "E2DA8DAFB90822DA6DA39C6FC40C4172",
+      "canonical_name": "易峥"
+    },
+    {
+      "shared_name": "羲和",
+      "alias_key": "B:10461",
+      "alias_name": "Xihe",
+      "canonical_key": "E4F91381CD2B14F963C84113B7E06665",
+      "canonical_name": "羲和"
+    },
+    {
+      "shared_name": "酷偕",
+      "alias_key": "B:10462",
+      "alias_name": "Kuxie",
+      "canonical_key": "DBFE99AEC8B415DF7F5B4B9700F1EC2D",
+      "canonical_name": "酷偕"
+    },
+    {
+      "shared_name": "秀豆",
+      "alias_key": "B:10464",
+      "alias_name": "Xiudou",
+      "canonical_key": "DDD0D18080016E5DD9E39DD738BC661C",
+      "canonical_name": "秀豆"
+    },
+    {
+      "shared_name": "鹏鹏",
+      "alias_key": "B:10505",
+      "alias_name": "Mlan",
+      "canonical_key": "D218F9422931A172DFE2B9160C646C4B",
+      "canonical_name": "鹏鹏"
+    },
+    {
+      "shared_name": "未央",
+      "alias_key": "lp:WeiYang",
+      "alias_name": "WeiYang",
+      "canonical_key": "FEC77937DF7DD29C1BEAE6DE2456AFF3",
+      "canonical_name": "未央"
+    },
+    {
+      "shared_name": "六点六",
+      "alias_key": "nick:59d7c1940d06e1b68573",
+      "alias_name": "六点六",
+      "canonical_key": "lp:6.6",
+      "canonical_name": "6.6"
+    },
+    {
+      "shared_name": "七杀",
+      "alias_key": "nick:c41125e4afaed55f6b4f",
+      "alias_name": "七杀",
+      "canonical_key": "lp:7Kill",
+      "canonical_name": "7Kill"
+    },
+    {
+      "shared_name": "倾城",
+      "alias_key": "nick:90a86d0c495dfa39ef1f",
+      "alias_name": "倾城",
+      "canonical_key": "lp:Allure",
+      "canonical_name": "Allure"
+    },
+    {
+      "shared_name": "百年",
+      "alias_key": "nick:2464dae5d7367820d044",
+      "alias_name": "百年",
+      "canonical_key": "lp:Bainian",
+      "canonical_name": "Bainian"
+    },
+    {
+      "shared_name": "道尔",
+      "alias_key": "nick:62ee8ceb1944ebb1768c",
+      "alias_name": "道尔",
+      "canonical_key": "lp:Daoer",
+      "canonical_name": "Daoer"
+    },
+    {
+      "shared_name": "胖墩",
+      "alias_key": "nick:cafe52f09fe548f7349b",
+      "alias_name": "胖墩",
+      "canonical_key": "lp:FatPier",
+      "canonical_name": "FatPier"
+    },
+    {
+      "shared_name": "小怪兽",
+      "alias_key": "wp:28131",
+      "alias_name": "小怪兽",
+      "canonical_key": "lp:GuaiShou",
+      "canonical_name": "GuaiShou"
+    },
+    {
+      "shared_name": "惜言",
+      "alias_key": "nick:e7cf6123d1a70a3bdb11",
+      "alias_name": "惜言",
+      "canonical_key": "lp:GuoKe",
+      "canonical_name": "GuoKe"
+    },
+    {
+      "shared_name": "荒年",
+      "alias_key": "nick:8872a71ccabe49f8e280",
+      "alias_name": "荒年",
+      "canonical_key": "lp:HuangNian",
+      "canonical_name": "HuangNian"
+    },
+    {
+      "shared_name": "浅笑",
+      "alias_key": "nick:2b5c376cc8e34bb0bbbf",
+      "alias_name": "浅笑",
+      "canonical_key": "lp:Qianxiao",
+      "canonical_name": "Qianxiao"
+    },
+    {
+      "shared_name": "输出",
+      "alias_key": "lp:Shuchu",
+      "alias_name": "Shuchu",
+      "canonical_key": "lp:SHuchu",
+      "canonical_name": "SHuchu"
+    },
+    {
+      "shared_name": "七夏",
+      "alias_key": "nick:8551851407f7ed4ba5c0",
+      "alias_name": "七夏",
+      "canonical_key": "lp:SevenSummer",
+      "canonical_name": "SevenSummer"
+    },
+    {
+      "shared_name": "神男",
+      "alias_key": "nick:88b4895fde5b6fb8d177",
+      "alias_name": "神男",
+      "canonical_key": "lp:Shennan",
+      "canonical_name": "Shennan"
+    },
+    {
+      "shared_name": "茶",
+      "alias_key": "nick:7e005ba311f86fa76eb0",
+      "alias_name": "茶",
+      "canonical_key": "lp:Tea",
+      "canonical_name": "Tea"
+    },
+    {
+      "shared_name": "天明",
+      "alias_key": "wp:26494",
+      "alias_name": "天明",
+      "canonical_key": "lp:TianMing",
+      "canonical_name": "TianMing"
+    },
+    {
+      "shared_name": "无痕",
+      "alias_key": "nick:21abaa3911b95947478f",
+      "alias_name": "无痕",
+      "canonical_key": "lp:WuHen",
+      "canonical_name": "WuHen"
+    },
+    {
+      "shared_name": "吴勉",
+      "alias_key": "nick:0e8148354dbbeac0b03e",
+      "alias_name": "吴勉",
+      "canonical_key": "lp:Wumian",
+      "canonical_name": "Wumian"
+    },
+    {
+      "shared_name": "Hico",
+      "alias_key": "nick:e83598196f51089a77ea",
+      "alias_name": "Hico",
+      "canonical_key": "lp:Wumian",
+      "canonical_name": "Wumian"
+    },
+    {
+      "shared_name": "夏末",
+      "alias_key": "nick:5da65e2989a0dd9e8beb",
+      "alias_name": "夏末",
+      "canonical_key": "lp:Xiamo",
+      "canonical_name": "Xiamo"
+    },
+    {
+      "shared_name": "小飞",
+      "alias_key": "nick:59a2a13f187e7692ad9f",
+      "alias_name": "小飞",
+      "canonical_key": "lp:XiaoFei",
+      "canonical_name": "XiaoFei"
+    },
+    {
+      "shared_name": "小剑",
+      "alias_key": "nick:397d38e1b24ebc99f94a",
+      "alias_name": "小剑",
+      "canonical_key": "lp:XiaoJian",
+      "canonical_name": "XiaoJian"
+    },
+    {
+      "shared_name": "逍遥",
+      "alias_key": "nick:ddb2711379655e616d2a",
+      "alias_name": "逍遥",
+      "canonical_key": "lp:XiaoYao",
+      "canonical_name": "XiaoYao"
+    },
+    {
+      "shared_name": "心醉",
+      "alias_key": "wp:28133",
+      "alias_name": "心醉",
+      "canonical_key": "lp:XinZui",
+      "canonical_name": "XinZui"
+    },
+    {
+      "shared_name": "轩泽",
+      "alias_key": "nick:7d5e60388647aad989b1",
+      "alias_name": "轩泽",
+      "canonical_key": "lp:Xuanze",
+      "canonical_name": "Xuanze"
+    }
+  ]
+}

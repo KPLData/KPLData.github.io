@@ -1,0 +1,263 @@
+{
+  "_note": "选手档案使用本站比赛时期的 ID，不能直接套用 Liquipedia 更新后的教练名。保留原名与全部别名供检索，历史逐局记录不改写。证据为 game_players 已收录比赛名；key 保持稳定。",
+  "lp:XingTian": {
+    "name": "XX",
+    "previous": "行天",
+    "reason": "孙翔：选手时期 26 局均为 XX；行天为教练时期名字。"
+  },
+  "lp:ZiQi": {
+    "name": "一笑",
+    "previous": "子旗",
+    "reason": "万子旗：选手时期 106 局均为一笑；子旗为后来的教练名。"
+  },
+  "lp:GuoKe": {
+    "name": "惜言",
+    "previous": "过客",
+    "reason": "代明宸：选手时期 121 局均为惜言；过客为教练名。"
+  },
+  "lp:Zhijian": {
+    "name": "Tiny",
+    "previous": "指尖",
+    "reason": "黄菁华：选手时期 58 局均为 Tiny；指尖为后来的教练名。"
+  },
+  "lp:Beckman": {
+    "name": "BKM",
+    "previous": "贝克曼",
+    "reason": "时皓：已收录选手比赛使用 BKM，贝克曼为教练名。"
+  },
+  "lp:NiuNiu": {
+    "name": "RX",
+    "previous": "牛牛",
+    "reason": "顾王帝：已收录选手比赛使用 RX（染血），牛牛为后来的教练名。"
+  },
+  "lp:NccCc": {
+    "name": "NccCc",
+    "previous": "奶茶",
+    "reason": "李托：已收录 50 局选手比赛均使用 NccCc；奶茶保留为别名。"
+  },
+  "lp:Knight": {
+    "name": "Knight",
+    "previous": "风劫",
+    "reason": "陈名铭：XQ 时期 267 局均使用 knight/Knight，不能用后来的中文别名替换。"
+  },
+  "lp:Song": {
+    "name": "Song",
+    "previous": "小宋",
+    "reason": "汤俊伟：QGhappy 时期 135 局均使用 Song。"
+  },
+  "lp:Ly": {
+    "name": "Ly",
+    "previous": "无忌",
+    "reason": "李旺：已收录 81 局比赛均使用 Ly。"
+  },
+  "lp:WenXu": {
+    "name": "DogRan",
+    "previous": "温旭",
+    "reason": "宋温旭：已收录 50 局比赛均使用 DogRan。"
+  },
+  "lp:MuSe": {
+    "name": "暮色",
+    "previous": "幕色",
+    "reason": "已收录 19 局均为暮色，修正 local_id 的同音字。"
+  },
+  "lp:Vow": {
+    "name": "怼怼",
+    "previous": "Vow",
+    "reason": "本站 341 局中 288 局使用 怼怼；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Drift": {
+    "name": "随风",
+    "previous": "Drift",
+    "reason": "本站 268 局中 169 局使用 随风；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Lanbo": {
+    "name": "兰博",
+    "previous": "Lanbo",
+    "reason": "本站 200 局中 185 局使用 兰博；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:XiaoJian": {
+    "name": "小剑",
+    "previous": "XiaoJian",
+    "reason": "本站 180 局中 180 局使用 小剑；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Huang Chao": {
+    "name": "黄大仙",
+    "previous": "Huang Chao",
+    "reason": "本站 153 局中 153 局使用 黄大仙；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Fangz": {
+    "name": "放纵",
+    "previous": "Fangz",
+    "reason": "本站 143 局中 111 局使用 放纵；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Chengzhi": {
+    "name": "橙汁",
+    "previous": "Chengzhi",
+    "reason": "本站 136 局中 136 局使用 橙汁；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Tea": {
+    "name": "茶",
+    "previous": "Tea",
+    "reason": "本站 114 局中 114 局使用 茶；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Shennan": {
+    "name": "神男",
+    "previous": "Shennan",
+    "reason": "本站 104 局中 104 局使用 神男；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Daoer": {
+    "name": "道尔",
+    "previous": "Daoer",
+    "reason": "本站 98 局中 98 局使用 道尔；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:XiaoYao": {
+    "name": "逍遥",
+    "previous": "XiaoYao",
+    "reason": "本站 97 局中 97 局使用 逍遥；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Jess": {
+    "name": "杰斯",
+    "previous": "Jess",
+    "reason": "本站 91 局中 91 局使用 杰斯；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Prince": {
+    "name": "王子",
+    "previous": "Prince",
+    "reason": "本站 86 局中 86 局使用 王子；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Anran": {
+    "name": "安然",
+    "previous": "Anran",
+    "reason": "本站 85 局中 85 局使用 安然；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:SHuchu": {
+    "name": "输出",
+    "previous": "SHuchu",
+    "reason": "本站 85 局中 85 局使用 输出；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Kongshan": {
+    "name": "空山",
+    "previous": "Kongshan",
+    "reason": "本站 84 局中 84 局使用 空山；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:JiangXiaoxiong": {
+    "name": "江晓熊",
+    "previous": "JiangXiaoxiong",
+    "reason": "本站 82 局中 82 局使用 江晓熊；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Huaqi": {
+    "name": "花七",
+    "previous": "Huaqi",
+    "reason": "本站 79 局中 79 局使用 花七；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Yuehen": {
+    "name": "月痕",
+    "previous": "Yuehen",
+    "reason": "本站 79 局中 79 局使用 月痕；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Gugu": {
+    "name": "沽沽",
+    "previous": "Gugu",
+    "reason": "本站 73 局中 73 局使用 沽沽；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Yusheng": {
+    "name": "余生",
+    "previous": "Yusheng",
+    "reason": "本站 71 局中 71 局使用 余生；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Yuqing": {
+    "name": "淤青",
+    "previous": "Yuqing",
+    "reason": "本站 63 局中 46 局使用 淤青；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Chuyong": {
+    "name": "初拥",
+    "previous": "Chuyong",
+    "reason": "本站 61 局中 61 局使用 初拥；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Bainian": {
+    "name": "百年",
+    "previous": "Bainian",
+    "reason": "本站 55 局中 55 局使用 百年；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:XiaoFei": {
+    "name": "小飞",
+    "previous": "XiaoFei",
+    "reason": "本站 52 局中 52 局使用 小飞；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:TianMing": {
+    "name": "天明",
+    "previous": "TianMing",
+    "reason": "本站 50 局中 45 局使用 天明；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Zhipei": {
+    "name": "支配",
+    "previous": "Zhipei",
+    "reason": "本站 48 局中 48 局使用 支配；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:SevenSummer": {
+    "name": "七夏",
+    "previous": "SevenSummer",
+    "reason": "本站 43 局中 43 局使用 七夏；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:WingGod": {
+    "name": "翼神",
+    "previous": "WingGod",
+    "reason": "本站 43 局中 43 局使用 翼神；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Acan": {
+    "name": "阿灿",
+    "previous": "Acan",
+    "reason": "本站 39 局中 39 局使用 阿灿；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Duoqing": {
+    "name": "多情",
+    "previous": "Duoqing",
+    "reason": "本站 36 局中 36 局使用 多情；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:HuangNian": {
+    "name": "荒年",
+    "previous": "HuangNian",
+    "reason": "本站 36 局中 36 局使用 荒年；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Perfect": {
+    "name": "完美",
+    "previous": "Perfect",
+    "reason": "本站 35 局中 35 局使用 完美；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:KuKu (Fan Chen)": {
+    "name": "酷酷",
+    "previous": "KuKu (Fan Chen)",
+    "reason": "本站 32 局中 32 局使用 酷酷；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:GuaiShou": {
+    "name": "小怪兽",
+    "previous": "GuaiShou",
+    "reason": "本站 29 局中 29 局使用 小怪兽；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Qianxiao": {
+    "name": "浅笑",
+    "previous": "Qianxiao",
+    "reason": "本站 19 局中 19 局使用 浅笑；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Nuonian": {
+    "name": "诺念",
+    "previous": "Nuonian",
+    "reason": "本站 16 局中 16 局使用 诺念；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:DuoCheng": {
+    "name": "堕城",
+    "previous": "DuoCheng",
+    "reason": "本站 13 局中 13 局使用 堕城；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Xiamo": {
+    "name": "夏末",
+    "previous": "Xiamo",
+    "reason": "本站 13 局中 13 局使用 夏末；原 LP 英文页名不是本站主要比赛显示名。"
+  },
+  "lp:Mojo": {
+    "name": "Mojo",
+    "previous": "末将",
+    "reason": "用户确认使用比赛常用 ID Mojo；本站已收录 179 局均使用 Mojo。中文别名末将保留检索。"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "note": "Official source openids retained verbatim; these two openids refer to the same person, Liu Fangkai (BaiYi). Canonical player_key is the JXG/DYG openid. JXG→VTG and VTG→DYG transfers are documented by the linked sources.",
+  "merges": [
+    {
+      "canonical_key": "40169943EB7FB67EB53AE88905CD007F",
+      "source_openid": "2FE76F4B0ECB608C366DC62D48652D02",
+      "player_name": "白衣",
+      "evidence_urls": [
+        "https://www.ttplus.cn/publish/app/data/2022/02/22/413721/os_news.html",
+        "https://liquipedia.net/honorofkings/Victorious_Gaming",
+        "https://m.hupu.com/bbs/626677953"
+      ]
+    }
+  ]
+}

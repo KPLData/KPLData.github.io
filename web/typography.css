@@ -1,0 +1,105 @@
+/* Readable Chinese UI type with a separate, proportional data face. */
+:root{
+  --font-ui:"PingFang SC","Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;
+  --font-data:"Segoe UI",Arial,"PingFang SC","Microsoft YaHei UI",sans-serif;
+  --fg2:#50545b;--fg3:#71746f;
+}
+html,body{font-family:var(--font-ui);font-size:16px;line-height:1.7;font-weight:400;letter-spacing:normal}
+button,input,select,textarea{font-family:var(--font-ui)}
+.mono,.num,.kpi .v,.kpi .v.wr,.dq-metric-values strong,.match-series-score>strong,
+.duel-kill-score strong,.tab-kills,.fbs,.bm-s{font-family:var(--font-data);font-variant-numeric:tabular-nums}
+.brand .logo{font-family:var(--font-data);font-size:33px;font-weight:750;letter-spacing:-1px}
+.brand .sub{font-size:15px;font-weight:700;letter-spacing:.4px}
+.brand small{font-family:var(--font-data);font-size:9px;letter-spacing:1.1px;font-weight:400}
+#nav a{font-size:16px;font-weight:400;padding-inline:18px}#nav a.on{font-weight:700}
+.topstat,.crumb,.pagehead .hint{font-size:14px;line-height:1.7}
+.pagehead h1{font-size:30px;line-height:1.45;font-weight:700;letter-spacing:0}
+.entity-head h1,[data-page="player"] .entity-head h1{font-size:32px;letter-spacing:0;font-weight:700}
+.entity-head .hint,[data-page="player"] .entity-head .hint{font-size:15px;line-height:1.7}
+.card h2{font-size:18px;font-weight:700;letter-spacing:0;line-height:1.5}
+.card h2 .more{font-size:14px;line-height:1.5}
+.kpi .v,.kpi .v.wr{font-size:36px;font-weight:600;letter-spacing:-.4px;line-height:1.3}
+.kpi .l{font-size:14px;line-height:1.6;text-wrap:balance}
+.player-kpis,.team-kpis{align-items:stretch}
+.kpi{min-height:126px}.player-kpis .kpi{min-height:112px}
+.home-intro h1{font-size:38px;font-weight:700;letter-spacing:0;line-height:1.45}
+.home-intro p{font-size:16px}.eyebrow{font-size:12px;letter-spacing:1px}
+.primary-link,.entity-action,.section-nav button,.retry-btn{font-size:15px}
+.dd>.btn,.sel,.seg button,.mini,.pager button,.pager .jump,.searchbar input{font-size:15px;min-height:40px}
+.searchbar .count,.dd .item,.dd .item .meta,.pager .info,.query-clear{font-size:14px}
+.dd .item{min-height:40px}.dd>.btn .n{font-size:12px}
+.tag,.badge,.chip,.trophy,.dq-scope-chip{font-size:13px;line-height:1.65}
+.seg button{font-weight:400}.seg button.on{font-weight:700}
+table{font-size:15px;line-height:1.65}
+thead th,.table-scroll thead th{font-size:14px;font-weight:400;letter-spacing:0;height:46px}
+.table-scroll tbody td,.table-scroll td.mono,.recent-card td:first-child,.recent-card td:nth-child(2),
+.recent-card td:last-child a,[data-page="data"] .table-scroll td,[data-page="data"] .tm{font-size:15px}
+.table-scroll tbody td{padding-block:13px}
+.kv,.kv .k,.kv .lbl,.barcell .lbl{font-size:15px}.kv .lbl small,.barcell .lbl small{font-size:13px}
+.lc-n{font-size:18px;font-weight:700}.lc-c{font-size:15px}.lc-m,.lc-src,.lc-d{font-size:13px}
+.yhead{font-size:16px}.yhead b{font-family:var(--font-data);font-size:28px;font-weight:600}
+.yhead .cnt{font-size:14px}.champchip .cn{font-size:14px}.champchip .cc{font-size:15px}
+.hcard .n{font-size:17px;font-weight:700}.hcard .s{font-size:14px;max-width:160px}
+.honour-card b{font-size:25px;font-weight:700;letter-spacing:0}.honour-label{font-size:16px;font-weight:400}
+.honour-card small{font-size:15px}.honour-group-title{font-size:16px}.honour-group-title strong{font:600 19px var(--font-data)}
+.honour-year{font:400 12px/17px var(--font-data);padding-inline:4px}
+.honour-item,.honour-item.honour-champion{padding-bottom:24px;min-height:96px}
+.honour-secondary-label{font-size:14px}.honour-item.honour-secondary-item{font-size:14px;line-height:1.6}
+.honour-tip{font-size:15px;line-height:1.65}.honour-tip b{font-size:16px;font-weight:700}
+.selection-row{font-size:15px;line-height:1.6;min-height:60px}.selection-header{font-size:13px;min-height:40px}
+.selection-rank,.selection-nickname,.selection-more>summary{font-size:14px}.selection-identity{line-height:1.6}
+.player-season-name{font-size:16px;line-height:1.65}.player-season-detail,.season-stats{font-size:14px;line-height:1.65}
+.team-era b,.team-spell-name b{font-size:15px;font-weight:700}.team-era small,.team-spell>small{font-size:13px;line-height:1.5}
+.team-era{min-width:220px;max-width:280px}
+.team-history-line{gap:4px}.placement{font-size:17px;line-height:1.5}
+.team-spell{min-width:0;max-width:100%}.team-spell-names{max-width:100%;flex-wrap:wrap;row-gap:9px}
+.dq-side>header>b{font-size:18px;font-weight:700}.dq-side>header>label{font-size:15px}
+.dq-picker>summary,.dq-options>button,.dq-chip,.dq-side-options select{font-size:15px}
+.dq-options small{font-size:13px}.dq-empty,.dq-side-options>label{font-size:14px}
+.dq-metric-title{font-size:16px}.dq-metric-title>span,.dq-metric-values span{font-size:14px}
+.dq-metric-values strong{font-size:30px;font-weight:600}.dq-metric-values small{font-size:13px}
+.query-views button{font-size:17px;font-weight:400}.query-views button.on{font-weight:700}
+#dq-description,#dq-count{font-size:15px}#dq-status{font-size:14px}
+#dq-table table,#dq-table th,#dq-table td{font-size:15px;line-height:1.7}
+#dq-table th{font-size:14px}#dq-table td{padding-block:14px}
+.dq-event,.dq-row-team,.dq-match-hero,.dq-match-player,.dq-match-player-name,.dq-outcome{font-size:14px}
+.dq-party,.dq-bp,.dq-partial{font-size:13px}.dq-head-score{font-size:23px!important;font-family:var(--font-data)}
+.dq-metric.inactive span,.dq-metric.inactive b,.sumbar{font-size:14px}
+.match-meta,.match-meta-bottom{font-size:14px}.match-team h1{font-size:30px;font-weight:700;letter-spacing:0}
+.match-series-score>strong{font-size:52px;font-weight:600}.match-series-score>small{font-size:14px}
+.match-games-caption{font-size:16px;font-weight:700}.match-games-caption small{font-size:13px;font-weight:400}
+.match-game-tab>span{font-size:16px}.match-game-tab small{font-size:13px}.tab-kills{font-size:25px}
+.match-bp-side h3{font-size:17px;font-weight:700}.match-bp-line>span{font-size:14px}.camp-label{font-size:12px}
+.duel-team-head>div{font-size:17px}.duel-kill-score small{font-size:14px}
+[data-page="game"] .duel-table th{font-size:14px}[data-page="game"] .duel-table td{font-size:15px}
+[data-page="game"] .duel-table .duel-role{font-size:13px}.duel-identity strong{font-size:16px}.duel-identity small{font-size:13px}
+.bm-meta{font-size:11px}.bm-row,.bm-n{font-size:13px}.bm-s{font-size:15px}.br-stage{font-size:14px}.br-stage span{font-size:12px}
+.notice,.match-notes,.unknown,.empty2{font-size:14px}.foot{font-size:13px;line-height:1.8}
+@media(max-width:1150px){.topbar{gap:18px}#nav a{padding-inline:13px}.brand .sub{font-size:14px}}
+@media(max-width:700px){
+  html,body{font-size:15px;line-height:1.7}
+  .brand .logo{font-size:30px}.brand .sub{font-size:14px}.brand small{font-size:8px}
+  #nav a{font-size:15px;padding-inline:11px}.topbar{padding-inline:14px}
+  .pagehead h1{font-size:27px}.entity-head h1,[data-page="player"] .entity-head h1{font-size:27px}
+  .entity-head .hint,[data-page="player"] .entity-head .hint{font-size:14px}
+  .crumb,.pagehead .hint,.card h2 .more{font-size:13px}.card h2{font-size:17px}
+  .kpi .v,.kpi .v.wr{font-size:31px}.kpi .l{font-size:13px}.kpi{min-height:110px}
+  .home-intro h1{font-size:29px}.home-intro p{font-size:15px}
+  .dd>.btn,.sel,.seg button,.pager button,.pager .jump,.searchbar input,.section-nav button,.entity-action{font-size:14px}
+  .player-season-name{font-size:15px}.player-season-detail,.season-stats,.team-season-row .season-stats{font-size:13px}
+  .team-spell-name b,.team-era b{font-size:14px}.team-era small,.team-spell>small{font-size:12px}
+  .honour-group-title{font-size:15px}.honour-item,.honour-item.honour-champion{min-height:87px}
+  .honour-year{font-size:11px}.honour-secondary-label,.honour-item.honour-secondary-item{font-size:13px}
+  .honour-card b{font-size:22px}.honour-label{font-size:15px}.honour-card small{font-size:14px}
+  .selection-row{font-size:14px}.selection-rank,.selection-position,.selection-nickname{font-size:13px}
+  .hcard .n{font-size:15px}.hcard .s{font-size:12px;max-width:110px}
+  .dq-picker>summary,.dq-chip,.dq-side-options select,.dq-side>header>label{font-size:14px}
+  .dq-common>.sel,.dq-common .dq-picker>summary,.dq-common>.query-clear{font-size:13px}
+  .dq-side-options>label,.dq-empty,.dq-metric-title>span,.dq-metric-values span{font-size:13px}
+  .dq-metric-title{font-size:15px}.dq-metric-values strong{font-size:27px}.dq-metric-values small{font-size:12px}
+  .query-views button{font-size:16px}#dq-description,#dq-status,#dq-count{font-size:14px}.dq-event{font-size:13px}
+  .match-team h1{font-size:18px}.match-meta,.match-meta-bottom{font-size:13px}.match-series-score>strong{font-size:36px}
+  .match-series-score>small{font-size:12px}.match-bp-side h3{font-size:14px}.match-bp-line>span{font-size:12px}
+  .duel-team-head>div>strong{font-size:13px}.duel-kill-score small{font-size:12px}
+  .foot{font-size:12px}
+}

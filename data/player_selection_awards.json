@@ -1,0 +1,3639 @@
+{
+  "reviewed_at": "2026-10-16",
+  "review_document": "docs\\KPL赛季与年度最佳阵容及年度最佳选手-核对稿-2026-10-16.md",
+  "review_sha256": "32f6aa23813f10aa5d6fa6d82078f934cb1f3d3a8fa0d35a5892c1ff9be5b0c8",
+  "scope": "KPL official season/annual awards; no third teams inferred",
+  "counts": {
+    "season_selection": 155,
+    "annual_selection": 35,
+    "legacy_annual_selection": 10,
+    "annual_best": 7
+  },
+  "records": [
+    {
+      "award_type": "season_selection",
+      "year": 2018,
+      "league_id": "L:King Pro League/2018/Spring",
+      "rank": 0,
+      "position": "上路",
+      "player_key": "CFD5FB9589587760CD3C44425C336E21",
+      "player_name": "诺言",
+      "team_name": "eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.douyu.com/cms/detail/new_list/8010.shtml"
+      ],
+      "name": "2018 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2018:L:King Pro League/2018/Spring:0:上路:CFD5FB9589587760CD3C44425C336E21"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2018,
+      "league_id": "L:King Pro League/2018/Spring",
+      "rank": 0,
+      "position": "打野",
+      "player_key": "lp:SHOU",
+      "player_name": "小兽",
+      "team_name": "BA黑凤梨",
+      "team_id": "10004",
+      "sources": [
+        "https://www.douyu.com/cms/detail/new_list/8010.shtml"
+      ],
+      "name": "2018 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2018:L:King Pro League/2018/Spring:0:打野:lp:SHOU"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2018,
+      "league_id": "L:King Pro League/2018/Spring",
+      "rank": 0,
+      "position": "中路",
+      "player_key": "C33F4D32C03321DF09F884E61C01394E",
+      "player_name": "暴风锐",
+      "team_name": "RNG.M",
+      "team_id": "10009",
+      "sources": [
+        "https://www.douyu.com/cms/detail/new_list/8010.shtml"
+      ],
+      "name": "2018 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2018:L:King Pro League/2018/Spring:0:中路:C33F4D32C03321DF09F884E61C01394E"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2018,
+      "league_id": "L:King Pro League/2018/Spring",
+      "rank": 0,
+      "position": "下路",
+      "player_key": "0821DA9D795FCD36B7EDA6E78EAAC2B0",
+      "player_name": "橘子",
+      "team_name": "eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.douyu.com/cms/detail/new_list/8010.shtml"
+      ],
+      "name": "2018 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2018:L:King Pro League/2018/Spring:0:下路:0821DA9D795FCD36B7EDA6E78EAAC2B0"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2018,
+      "league_id": "L:King Pro League/2018/Spring",
+      "rank": 0,
+      "position": "辅助",
+      "player_key": "91C65C11C1BA16F63A59C4E571394E18",
+      "player_name": "koko",
+      "team_name": "EDG.M",
+      "team_id": "10002",
+      "sources": [
+        "https://www.douyu.com/cms/detail/new_list/8010.shtml"
+      ],
+      "name": "2018 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2018:L:King Pro League/2018/Spring:0:辅助:91C65C11C1BA16F63A59C4E571394E18"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2018,
+      "league_id": "L:King Pro League/2018/Fall",
+      "rank": 0,
+      "position": "上路",
+      "player_key": "lp:6.6",
+      "player_name": "六点六",
+      "team_name": "BA黑凤梨",
+      "team_id": "10004",
+      "sources": [
+        "https://www.ttplus.cn/publish/app/data/2018/11/30/199315/os_news.html"
+      ],
+      "name": "2018 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2018:L:King Pro League/2018/Fall:0:上路:lp:6.6"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2018,
+      "league_id": "L:King Pro League/2018/Fall",
+      "rank": 0,
+      "position": "打野",
+      "player_key": "F1BCCA006C3701F765FD5D8AE9DC349F",
+      "player_name": "虔诚",
+      "team_name": "RNG.M",
+      "team_id": "10009",
+      "sources": [
+        "https://www.ttplus.cn/publish/app/data/2018/11/30/199315/os_news.html"
+      ],
+      "name": "2018 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2018:L:King Pro League/2018/Fall:0:打野:F1BCCA006C3701F765FD5D8AE9DC349F"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2018,
+      "league_id": "L:King Pro League/2018/Fall",
+      "rank": 0,
+      "position": "中路",
+      "player_key": "919D5E5E2A9039A5E7393859C9B4E012",
+      "player_name": "久诚",
+      "team_name": "Hero久竞",
+      "team_id": "10007",
+      "sources": [
+        "https://www.ttplus.cn/publish/app/data/2018/11/30/199315/os_news.html"
+      ],
+      "name": "2018 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2018:L:King Pro League/2018/Fall:0:中路:919D5E5E2A9039A5E7393859C9B4E012"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2018,
+      "league_id": "L:King Pro League/2018/Fall",
+      "rank": 0,
+      "position": "下路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "BA黑凤梨",
+      "team_id": "10004",
+      "sources": [
+        "https://www.ttplus.cn/publish/app/data/2018/11/30/199315/os_news.html"
+      ],
+      "name": "2018 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2018:L:King Pro League/2018/Fall:0:下路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2018,
+      "league_id": "L:King Pro League/2018/Fall",
+      "rank": 0,
+      "position": "辅助",
+      "player_key": "lp:770",
+      "player_name": "770",
+      "team_name": "BA黑凤梨",
+      "team_id": "10004",
+      "sources": [
+        "https://www.ttplus.cn/publish/app/data/2018/11/30/199315/os_news.html"
+      ],
+      "name": "2018 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2018:L:King Pro League/2018/Fall:0:辅助:lp:770"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2019,
+      "league_id": "20190001",
+      "rank": 0,
+      "position": "上路",
+      "player_key": "8DE9AA986DBA66F6F9D813357E61D7C3",
+      "player_name": "Djie／渡劫",
+      "team_name": "RW侠",
+      "team_id": "10018",
+      "sources": [
+        "https://shouyou.3dmgame.com/news/39026.html"
+      ],
+      "name": "2019 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2019:20190001:0:上路:8DE9AA986DBA66F6F9D813357E61D7C3"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2019,
+      "league_id": "20190001",
+      "rank": 0,
+      "position": "打野",
+      "player_key": "D218F9422931A172DFE2B9160C646C4B",
+      "player_name": "鹏鹏",
+      "team_name": "GK",
+      "team_id": "10016",
+      "sources": [
+        "https://shouyou.3dmgame.com/news/39026.html"
+      ],
+      "name": "2019 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2019:20190001:0:打野:D218F9422931A172DFE2B9160C646C4B"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2019,
+      "league_id": "20190001",
+      "rank": 0,
+      "position": "中路",
+      "player_key": "A25A35A18EE5DC93117789871D929E83",
+      "player_name": "Cat",
+      "team_name": "eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://shouyou.3dmgame.com/news/39026.html"
+      ],
+      "name": "2019 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2019:20190001:0:中路:A25A35A18EE5DC93117789871D929E83"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2019,
+      "league_id": "20190001",
+      "rank": 0,
+      "position": "下路",
+      "player_key": "1D9FE3C27E1D59E8DAC386A9962F0955",
+      "player_name": "阿改",
+      "team_name": "GK",
+      "team_id": "10016",
+      "sources": [
+        "https://shouyou.3dmgame.com/news/39026.html"
+      ],
+      "name": "2019 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2019:20190001:0:下路:1D9FE3C27E1D59E8DAC386A9962F0955"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2019,
+      "league_id": "20190001",
+      "rank": 0,
+      "position": "辅助",
+      "player_key": "lp:FatPier",
+      "player_name": "胖墩",
+      "team_name": "GK",
+      "team_id": "10016",
+      "sources": [
+        "https://shouyou.3dmgame.com/news/39026.html"
+      ],
+      "name": "2019 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2019:20190001:0:辅助:lp:FatPier"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2019,
+      "league_id": "20190004",
+      "rank": 0,
+      "position": "对抗路",
+      "player_key": "8DE9AA986DBA66F6F9D813357E61D7C3",
+      "player_name": "Djie／渡劫",
+      "team_name": "RW侠",
+      "team_id": "10018",
+      "sources": [
+        "https://www.wanplus.cn/article/266200.html"
+      ],
+      "name": "2019 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2019:20190004:0:对抗路:8DE9AA986DBA66F6F9D813357E61D7C3"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2019,
+      "league_id": "20190004",
+      "rank": 0,
+      "position": "打野",
+      "player_key": "6317ACA4810A9CE2501FA24B0050C02F",
+      "player_name": "花海",
+      "team_name": "eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.wanplus.cn/article/266200.html"
+      ],
+      "name": "2019 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2019:20190004:0:打野:6317ACA4810A9CE2501FA24B0050C02F"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2019,
+      "league_id": "20190004",
+      "rank": 0,
+      "position": "中路",
+      "player_key": "73D09DF6368EAA1198B9B43DCDCA8536",
+      "player_name": "Mojo／末将",
+      "team_name": "QGhappy",
+      "team_id": "10001",
+      "sources": [
+        "https://www.wanplus.cn/article/266200.html"
+      ],
+      "name": "2019 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2019:20190004:0:中路:73D09DF6368EAA1198B9B43DCDCA8536"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2019,
+      "league_id": "20190004",
+      "rank": 0,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://www.wanplus.cn/article/266200.html"
+      ],
+      "name": "2019 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2019:20190004:0:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2019,
+      "league_id": "20190004",
+      "rank": 0,
+      "position": "辅助",
+      "player_key": "558B8536033B16FEC1FF02F3E02FC1D1",
+      "player_name": "Zero",
+      "team_name": "RNG.M",
+      "team_id": "10009",
+      "sources": [
+        "https://www.wanplus.cn/article/266200.html"
+      ],
+      "name": "2019 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2019:20190004:0:辅助:558B8536033B16FEC1FF02F3E02FC1D1"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200001",
+      "rank": 0,
+      "position": "对抗路",
+      "player_key": "7E1379DA0DE522674BE6D3D950792E19",
+      "player_name": "清清",
+      "team_name": "DYG",
+      "team_id": "10008",
+      "sources": [
+        "https://www.chaofan.com/news/em4s9cwsg6y4cre.html"
+      ],
+      "name": "2020 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2020:20200001:0:对抗路:7E1379DA0DE522674BE6D3D950792E19"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200001",
+      "rank": 0,
+      "position": "打野",
+      "player_key": "B0019B42DA5B187F036E30193F5BC1C6",
+      "player_name": "晨阳",
+      "team_name": "杭州LGD大鹅",
+      "team_id": "10031",
+      "sources": [
+        "https://www.chaofan.com/news/em4s9cwsg6y4cre.html"
+      ],
+      "name": "2020 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2020:20200001:0:打野:B0019B42DA5B187F036E30193F5BC1C6"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200001",
+      "rank": 0,
+      "position": "中路",
+      "player_key": "919D5E5E2A9039A5E7393859C9B4E012",
+      "player_name": "久诚",
+      "team_name": "DYG",
+      "team_id": "10008",
+      "sources": [
+        "https://www.chaofan.com/news/em4s9cwsg6y4cre.html"
+      ],
+      "name": "2020 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2020:20200001:0:中路:919D5E5E2A9039A5E7393859C9B4E012"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200001",
+      "rank": 0,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://www.chaofan.com/news/em4s9cwsg6y4cre.html"
+      ],
+      "name": "2020 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2020:20200001:0:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200001",
+      "rank": 0,
+      "position": "辅助",
+      "player_key": "25822801F76AF7A8471C0145FFDAC065",
+      "player_name": "清凡",
+      "team_name": "杭州LGD大鹅",
+      "team_id": "10031",
+      "sources": [
+        "https://www.chaofan.com/news/em4s9cwsg6y4cre.html"
+      ],
+      "name": "2020 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2020:20200001:0:辅助:25822801F76AF7A8471C0145FFDAC065"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200004",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "7E1379DA0DE522674BE6D3D950792E19",
+      "player_name": "清清",
+      "team_name": "DYG",
+      "team_id": "10008",
+      "sources": [
+        "https://news.zhibo8.com/game/2020-12-24/5fe4549be5753.htm"
+      ],
+      "name": "2020 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2020:20200004:1:对抗路:7E1379DA0DE522674BE6D3D950792E19"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200004",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "7D1D29C1629432D8FA2E1CE299D1DF0C",
+      "player_name": "小义",
+      "team_name": "DYG",
+      "team_id": "10008",
+      "sources": [
+        "https://news.zhibo8.com/game/2020-12-24/5fe4549be5753.htm"
+      ],
+      "name": "2020 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2020:20200004:1:打野:7D1D29C1629432D8FA2E1CE299D1DF0C"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200004",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "266AEF44E79032783D720F7709D50BEB",
+      "player_name": "萧玦",
+      "team_name": "DYG",
+      "team_id": "10008",
+      "sources": [
+        "https://news.zhibo8.com/game/2020-12-24/5fe4549be5753.htm"
+      ],
+      "name": "2020 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2020:20200004:1:中路:266AEF44E79032783D720F7709D50BEB"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200004",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://news.zhibo8.com/game/2020-12-24/5fe4549be5753.htm"
+      ],
+      "name": "2020 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2020:20200004:1:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200004",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "8B242820C3F35C0DEFB9F257D4020BC4",
+      "player_name": "星宇",
+      "team_name": "DYG",
+      "team_id": "10008",
+      "sources": [
+        "https://news.zhibo8.com/game/2020-12-24/5fe4549be5753.htm"
+      ],
+      "name": "2020 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2020:20200004:1:游走:8B242820C3F35C0DEFB9F257D4020BC4"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200004",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "C19D0F7E18428F851F9CBED82071436D",
+      "player_name": "君诏",
+      "team_name": "杭州LGD大鹅",
+      "team_id": "10031",
+      "sources": [
+        "https://news.zhibo8.com/game/2020-12-24/5fe4549be5753.htm"
+      ],
+      "name": "2020 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2020:20200004:2:对抗路:C19D0F7E18428F851F9CBED82071436D"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200004",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "B61E31C87EB42BE852DEADE5273AB0DE",
+      "player_name": "暖阳",
+      "team_name": "WB.TS",
+      "team_id": "10003",
+      "sources": [
+        "https://news.zhibo8.com/game/2020-12-24/5fe4549be5753.htm"
+      ],
+      "name": "2020 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2020:20200004:2:打野:B61E31C87EB42BE852DEADE5273AB0DE"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200004",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "6D24B00C1B9E76BCA81D5D7A01DEA2FB",
+      "player_name": "笑影",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://news.zhibo8.com/game/2020-12-24/5fe4549be5753.htm"
+      ],
+      "name": "2020 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2020:20200004:2:中路:6D24B00C1B9E76BCA81D5D7A01DEA2FB"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200004",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "E2DA8DAFB90822DA6DA39C6FC40C4172",
+      "player_name": "易峥",
+      "team_name": "DYG",
+      "team_id": "10008",
+      "sources": [
+        "https://news.zhibo8.com/game/2020-12-24/5fe4549be5753.htm"
+      ],
+      "name": "2020 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2020:20200004:2:发育路:E2DA8DAFB90822DA6DA39C6FC40C4172"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2020,
+      "league_id": "20200004",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "25822801F76AF7A8471C0145FFDAC065",
+      "player_name": "清凡",
+      "team_name": "杭州LGD大鹅",
+      "team_id": "10031",
+      "sources": [
+        "https://news.zhibo8.com/game/2020-12-24/5fe4549be5753.htm"
+      ],
+      "name": "2020 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2020:20200004:2:游走:25822801F76AF7A8471C0145FFDAC065"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "202100201",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "7E1379DA0DE522674BE6D3D950792E19",
+      "player_name": "清清",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://www.chaofan.com/news/e08sjc4sm1koapl.html"
+      ],
+      "name": "2021 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2021:202100201:1:对抗路:7E1379DA0DE522674BE6D3D950792E19"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "202100201",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "65907C634614595853DF76D9708F0E04",
+      "player_name": "初晨",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://www.chaofan.com/news/e08sjc4sm1koapl.html"
+      ],
+      "name": "2021 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2021:202100201:1:打野:65907C634614595853DF76D9708F0E04"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "202100201",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "B9134A31BCF50E4600D1DEDFB79A2735",
+      "player_name": "清融",
+      "team_name": "南京Hero久竞",
+      "team_id": "10007",
+      "sources": [
+        "https://www.chaofan.com/news/e08sjc4sm1koapl.html"
+      ],
+      "name": "2021 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2021:202100201:1:中路:B9134A31BCF50E4600D1DEDFB79A2735"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "202100201",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "173D32D798D7CA169EB60BE1B0D4E4FB",
+      "player_name": "久酷",
+      "team_name": "南京Hero久竞",
+      "team_id": "10007",
+      "sources": [
+        "https://www.chaofan.com/news/e08sjc4sm1koapl.html"
+      ],
+      "name": "2021 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2021:202100201:1:发育路:173D32D798D7CA169EB60BE1B0D4E4FB"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "202100201",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "6A3F17E8187CCCAB514B6BE9A8F7C209",
+      "player_name": "子阳",
+      "team_name": "南京Hero久竞",
+      "team_id": "10007",
+      "sources": [
+        "https://www.chaofan.com/news/e08sjc4sm1koapl.html"
+      ],
+      "name": "2021 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2021:202100201:1:游走:6A3F17E8187CCCAB514B6BE9A8F7C209"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "202100201",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "9F13A5F29B96662F5C16147FB67AB955",
+      "player_name": "星痕",
+      "team_name": "南京Hero久竞",
+      "team_id": "10007",
+      "sources": [
+        "https://www.chaofan.com/news/e08sjc4sm1koapl.html"
+      ],
+      "name": "2021 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2021:202100201:2:对抗路:9F13A5F29B96662F5C16147FB67AB955"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "202100201",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "F95EE73A43207678BF73129A2717E243",
+      "player_name": "无畏",
+      "team_name": "南京Hero久竞",
+      "team_id": "10007",
+      "sources": [
+        "https://www.chaofan.com/news/e08sjc4sm1koapl.html"
+      ],
+      "name": "2021 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2021:202100201:2:打野:F95EE73A43207678BF73129A2717E243"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "202100201",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "5CAC8191AF8F3503F7D7C9B3A3D5D171",
+      "player_name": "九尾",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://www.chaofan.com/news/e08sjc4sm1koapl.html"
+      ],
+      "name": "2021 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2021:202100201:2:中路:5CAC8191AF8F3503F7D7C9B3A3D5D171"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "202100201",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "B85FF8B85DEC3E142B8FD38CF06AE36F",
+      "player_name": "钎城",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://www.chaofan.com/news/e08sjc4sm1koapl.html"
+      ],
+      "name": "2021 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2021:202100201:2:发育路:B85FF8B85DEC3E142B8FD38CF06AE36F"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "202100201",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "B60BEC66456FDE26DDF9B6F7BCCE6131",
+      "player_name": "冰尘",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://www.chaofan.com/news/e08sjc4sm1koapl.html"
+      ],
+      "name": "2021 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2021:202100201:2:游走:B60BEC66456FDE26DDF9B6F7BCCE6131"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "20210004",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "98562D49FEF03808BFF786C0123E84AC",
+      "player_name": "坦然",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.taptap.cn/moment/225693005720323142"
+      ],
+      "name": "2021 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2021:20210004:1:对抗路:98562D49FEF03808BFF786C0123E84AC"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "20210004",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "6317ACA4810A9CE2501FA24B0050C02F",
+      "player_name": "花海",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.taptap.cn/moment/225693005720323142"
+      ],
+      "name": "2021 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2021:20210004:1:打野:6317ACA4810A9CE2501FA24B0050C02F"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "20210004",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "B9134A31BCF50E4600D1DEDFB79A2735",
+      "player_name": "清融",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.taptap.cn/moment/225693005720323142"
+      ],
+      "name": "2021 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2021:20210004:1:中路:B9134A31BCF50E4600D1DEDFB79A2735"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "20210004",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "E2DA8DAFB90822DA6DA39C6FC40C4172",
+      "player_name": "易峥",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.taptap.cn/moment/225693005720323142"
+      ],
+      "name": "2021 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2021:20210004:1:发育路:E2DA8DAFB90822DA6DA39C6FC40C4172"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "20210004",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "6A3F17E8187CCCAB514B6BE9A8F7C209",
+      "player_name": "子阳",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.taptap.cn/moment/225693005720323142"
+      ],
+      "name": "2021 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2021:20210004:1:游走:6A3F17E8187CCCAB514B6BE9A8F7C209"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "20210004",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "7E1379DA0DE522674BE6D3D950792E19",
+      "player_name": "清清",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://www.taptap.cn/moment/225693005720323142"
+      ],
+      "name": "2021 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2021:20210004:2:对抗路:7E1379DA0DE522674BE6D3D950792E19"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "20210004",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "C0BDDF50FB07FCE424537BFE33078807",
+      "player_name": "不然",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://www.taptap.cn/moment/225693005720323142"
+      ],
+      "name": "2021 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2021:20210004:2:打野:C0BDDF50FB07FCE424537BFE33078807"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "20210004",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "5CAC8191AF8F3503F7D7C9B3A3D5D171",
+      "player_name": "九尾",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://www.taptap.cn/moment/225693005720323142"
+      ],
+      "name": "2021 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2021:20210004:2:中路:5CAC8191AF8F3503F7D7C9B3A3D5D171"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "20210004",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "B85FF8B85DEC3E142B8FD38CF06AE36F",
+      "player_name": "钎城",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://www.taptap.cn/moment/225693005720323142"
+      ],
+      "name": "2021 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2021:20210004:2:发育路:B85FF8B85DEC3E142B8FD38CF06AE36F"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2021,
+      "league_id": "20210004",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "1D9FE3C27E1D59E8DAC386A9962F0955",
+      "player_name": "阿改",
+      "team_name": "佛山GK",
+      "team_id": "10016",
+      "sources": [
+        "https://www.taptap.cn/moment/225693005720323142"
+      ],
+      "name": "2021 KPL 秋季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2021:20210004:2:游走:1D9FE3C27E1D59E8DAC386A9962F0955"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220001",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "98562D49FEF03808BFF786C0123E84AC",
+      "player_name": "坦然",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.sina.cn/news/detail/4768694839019175.html"
+      ],
+      "name": "2022 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2022:20220001:1:对抗路:98562D49FEF03808BFF786C0123E84AC"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220001",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "6317ACA4810A9CE2501FA24B0050C02F",
+      "player_name": "花海",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.sina.cn/news/detail/4768694839019175.html"
+      ],
+      "name": "2022 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2022:20220001:1:打野:6317ACA4810A9CE2501FA24B0050C02F"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220001",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "B9134A31BCF50E4600D1DEDFB79A2735",
+      "player_name": "清融",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.sina.cn/news/detail/4768694839019175.html"
+      ],
+      "name": "2022 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2022:20220001:1:中路:B9134A31BCF50E4600D1DEDFB79A2735"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220001",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "E2DA8DAFB90822DA6DA39C6FC40C4172",
+      "player_name": "易峥",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.sina.cn/news/detail/4768694839019175.html"
+      ],
+      "name": "2022 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2022:20220001:1:发育路:E2DA8DAFB90822DA6DA39C6FC40C4172"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220001",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "6A3F17E8187CCCAB514B6BE9A8F7C209",
+      "player_name": "子阳",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.sina.cn/news/detail/4768694839019175.html"
+      ],
+      "name": "2022 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2022:20220001:1:游走:6A3F17E8187CCCAB514B6BE9A8F7C209"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220001",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "81AEA3A32BA205D61F400FA612808490",
+      "player_name": "Fly",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/4768694839019175.html"
+      ],
+      "name": "2022 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2022:20220001:2:对抗路:81AEA3A32BA205D61F400FA612808490"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220001",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "4A0A09289775D2E149FAC04A94E8E706",
+      "player_name": "今屿",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/4768694839019175.html"
+      ],
+      "name": "2022 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2022:20220001:2:打野:4A0A09289775D2E149FAC04A94E8E706"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220001",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "9D9BA884970D4843EBCBA67AE45DFB47",
+      "player_name": "向鱼",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/4768694839019175.html"
+      ],
+      "name": "2022 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2022:20220001:2:中路:9D9BA884970D4843EBCBA67AE45DFB47"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220001",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "C9D941685D82271FE93B9D835B50BDBE",
+      "player_name": "妖刀",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/4768694839019175.html"
+      ],
+      "name": "2022 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2022:20220001:2:发育路:C9D941685D82271FE93B9D835B50BDBE"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220001",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "1D9FE3C27E1D59E8DAC386A9962F0955",
+      "player_name": "阿改",
+      "team_name": "佛山GK",
+      "team_id": "10016",
+      "sources": [
+        "https://www.sina.cn/news/detail/4768694839019175.html"
+      ],
+      "name": "2022 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2022:20220001:2:游走:1D9FE3C27E1D59E8DAC386A9962F0955"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220002",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "81AEA3A32BA205D61F400FA612808490",
+      "player_name": "Fly",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://m.hupu.com/bbs/55480519.html"
+      ],
+      "name": "2022 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2022:20220002:1:对抗路:81AEA3A32BA205D61F400FA612808490"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220002",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "32A60408B2D697ABC6F8F84919412C37",
+      "player_name": "小胖",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://m.hupu.com/bbs/55480519.html"
+      ],
+      "name": "2022 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2022:20220002:1:打野:32A60408B2D697ABC6F8F84919412C37"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220002",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "B9134A31BCF50E4600D1DEDFB79A2735",
+      "player_name": "清融",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://m.hupu.com/bbs/55480519.html"
+      ],
+      "name": "2022 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2022:20220002:1:中路:B9134A31BCF50E4600D1DEDFB79A2735"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220002",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "C9D941685D82271FE93B9D835B50BDBE",
+      "player_name": "妖刀",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://m.hupu.com/bbs/55480519.html"
+      ],
+      "name": "2022 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2022:20220002:1:发育路:C9D941685D82271FE93B9D835B50BDBE"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220002",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "6A3F17E8187CCCAB514B6BE9A8F7C209",
+      "player_name": "子阳",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://m.hupu.com/bbs/55480519.html"
+      ],
+      "name": "2022 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2022:20220002:1:游走:6A3F17E8187CCCAB514B6BE9A8F7C209"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220002",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "98562D49FEF03808BFF786C0123E84AC",
+      "player_name": "坦然",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://m.hupu.com/bbs/55480519.html"
+      ],
+      "name": "2022 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2022:20220002:2:对抗路:98562D49FEF03808BFF786C0123E84AC"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220002",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "6317ACA4810A9CE2501FA24B0050C02F",
+      "player_name": "花海",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://m.hupu.com/bbs/55480519.html"
+      ],
+      "name": "2022 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2022:20220002:2:打野:6317ACA4810A9CE2501FA24B0050C02F"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220002",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "9D9BA884970D4843EBCBA67AE45DFB47",
+      "player_name": "向鱼",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://m.hupu.com/bbs/55480519.html"
+      ],
+      "name": "2022 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2022:20220002:2:中路:9D9BA884970D4843EBCBA67AE45DFB47"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220002",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "E2DA8DAFB90822DA6DA39C6FC40C4172",
+      "player_name": "易峥",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://m.hupu.com/bbs/55480519.html"
+      ],
+      "name": "2022 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2022:20220002:2:发育路:E2DA8DAFB90822DA6DA39C6FC40C4172"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2022,
+      "league_id": "20220002",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "29F240524C1D1CD365DEF6C5FB3163D0",
+      "player_name": "帆帆",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://m.hupu.com/bbs/55480519.html"
+      ],
+      "name": "2022 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2022:20220002:2:游走:29F240524C1D1CD365DEF6C5FB3163D0"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230001",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "81AEA3A32BA205D61F400FA612808490",
+      "player_name": "Fly",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/4903121865671256.html",
+        "https://news.zhibo8.com/game/2023-05-19/64671d0632090native.htm"
+      ],
+      "name": "2023 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2023:20230001:1:对抗路:81AEA3A32BA205D61F400FA612808490"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230001",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "32A60408B2D697ABC6F8F84919412C37",
+      "player_name": "小胖",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/4903121865671256.html",
+        "https://news.zhibo8.com/game/2023-05-19/64671d0632090native.htm"
+      ],
+      "name": "2023 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2023:20230001:1:打野:32A60408B2D697ABC6F8F84919412C37"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230001",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "9D9BA884970D4843EBCBA67AE45DFB47",
+      "player_name": "向鱼",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/4903121865671256.html",
+        "https://news.zhibo8.com/game/2023-05-19/64671d0632090native.htm"
+      ],
+      "name": "2023 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2023:20230001:1:中路:9D9BA884970D4843EBCBA67AE45DFB47"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230001",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "C9D941685D82271FE93B9D835B50BDBE",
+      "player_name": "妖刀",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/4903121865671256.html",
+        "https://news.zhibo8.com/game/2023-05-19/64671d0632090native.htm"
+      ],
+      "name": "2023 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2023:20230001:1:发育路:C9D941685D82271FE93B9D835B50BDBE"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230001",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "29F240524C1D1CD365DEF6C5FB3163D0",
+      "player_name": "帆帆",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/4903121865671256.html",
+        "https://news.zhibo8.com/game/2023-05-19/64671d0632090native.htm"
+      ],
+      "name": "2023 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2023:20230001:1:游走:29F240524C1D1CD365DEF6C5FB3163D0"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230001",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "A4F5BBC8EF3DE26F0DB66A63C1DCC954",
+      "player_name": "梓墨",
+      "team_name": "北京WB",
+      "team_id": "10003",
+      "sources": [
+        "https://www.sina.cn/news/detail/4903121865671256.html",
+        "https://news.zhibo8.com/game/2023-05-19/64671d0632090native.htm"
+      ],
+      "name": "2023 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2023:20230001:2:对抗路:A4F5BBC8EF3DE26F0DB66A63C1DCC954"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230001",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "B61E31C87EB42BE852DEADE5273AB0DE",
+      "player_name": "暖阳",
+      "team_name": "北京WB",
+      "team_id": "10003",
+      "sources": [
+        "https://www.sina.cn/news/detail/4903121865671256.html",
+        "https://news.zhibo8.com/game/2023-05-19/64671d0632090native.htm"
+      ],
+      "name": "2023 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2023:20230001:2:打野:B61E31C87EB42BE852DEADE5273AB0DE"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230001",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "72E2A6C9A3D10B063D0AC5FE559213DA",
+      "player_name": "花卷",
+      "team_name": "北京WB",
+      "team_id": "10003",
+      "sources": [
+        "https://www.sina.cn/news/detail/4903121865671256.html",
+        "https://news.zhibo8.com/game/2023-05-19/64671d0632090native.htm"
+      ],
+      "name": "2023 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2023:20230001:2:中路:72E2A6C9A3D10B063D0AC5FE559213DA"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230001",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "891E14BB89089AB10610A3566750F687",
+      "player_name": "梦岚",
+      "team_name": "佛山DRG",
+      "team_id": "10016",
+      "sources": [
+        "https://www.sina.cn/news/detail/4903121865671256.html",
+        "https://news.zhibo8.com/game/2023-05-19/64671d0632090native.htm"
+      ],
+      "name": "2023 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2023:20230001:2:发育路:891E14BB89089AB10610A3566750F687"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230001",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "A25A35A18EE5DC93117789871D929E83",
+      "player_name": "Cat",
+      "team_name": "杭州LGD大鹅",
+      "team_id": "10031",
+      "sources": [
+        "https://www.sina.cn/news/detail/4903121865671256.html",
+        "https://news.zhibo8.com/game/2023-05-19/64671d0632090native.htm"
+      ],
+      "name": "2023 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2023:20230001:2:游走:A25A35A18EE5DC93117789871D929E83"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230002",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "7E1379DA0DE522674BE6D3D950792E19",
+      "player_name": "清清",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://news.zhibo8.com/other/2023-09-19/650965bc44164native.htm",
+        "https://news.zhibo8.com/game/2023-09-19/650969d9a4145native.htm"
+      ],
+      "name": "2023 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2023:20230002:1:对抗路:7E1379DA0DE522674BE6D3D950792E19"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230002",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "C0BDDF50FB07FCE424537BFE33078807",
+      "player_name": "不然",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://news.zhibo8.com/other/2023-09-19/650965bc44164native.htm",
+        "https://news.zhibo8.com/game/2023-09-19/650969d9a4145native.htm"
+      ],
+      "name": "2023 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2023:20230002:1:打野:C0BDDF50FB07FCE424537BFE33078807"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230002",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "DA45D588FCE4E4AD2F8E817EA4629B32",
+      "player_name": "紫幻",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://news.zhibo8.com/other/2023-09-19/650965bc44164native.htm",
+        "https://news.zhibo8.com/game/2023-09-19/650969d9a4145native.htm"
+      ],
+      "name": "2023 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2023:20230002:1:中路:DA45D588FCE4E4AD2F8E817EA4629B32"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230002",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "A9A6C2449683B006DBF49334AE23E939",
+      "player_name": "风箫",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://news.zhibo8.com/other/2023-09-19/650965bc44164native.htm",
+        "https://news.zhibo8.com/game/2023-09-19/650969d9a4145native.htm"
+      ],
+      "name": "2023 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2023:20230002:1:发育路:A9A6C2449683B006DBF49334AE23E939"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230002",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "29F240524C1D1CD365DEF6C5FB3163D0",
+      "player_name": "帆帆",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://news.zhibo8.com/other/2023-09-19/650965bc44164native.htm",
+        "https://news.zhibo8.com/game/2023-09-19/650969d9a4145native.htm"
+      ],
+      "name": "2023 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2023:20230002:1:游走:29F240524C1D1CD365DEF6C5FB3163D0"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230002",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "81AEA3A32BA205D61F400FA612808490",
+      "player_name": "Fly",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://news.zhibo8.com/other/2023-09-19/650965bc44164native.htm",
+        "https://news.zhibo8.com/game/2023-09-19/650969d9a4145native.htm"
+      ],
+      "name": "2023 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2023:20230002:2:对抗路:81AEA3A32BA205D61F400FA612808490"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230002",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "32A60408B2D697ABC6F8F84919412C37",
+      "player_name": "小胖",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://news.zhibo8.com/other/2023-09-19/650965bc44164native.htm",
+        "https://news.zhibo8.com/game/2023-09-19/650969d9a4145native.htm"
+      ],
+      "name": "2023 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2023:20230002:2:打野:32A60408B2D697ABC6F8F84919412C37"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230002",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "9D9BA884970D4843EBCBA67AE45DFB47",
+      "player_name": "向鱼",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://news.zhibo8.com/other/2023-09-19/650965bc44164native.htm",
+        "https://news.zhibo8.com/game/2023-09-19/650969d9a4145native.htm"
+      ],
+      "name": "2023 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2023:20230002:2:中路:9D9BA884970D4843EBCBA67AE45DFB47"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230002",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "C9D941685D82271FE93B9D835B50BDBE",
+      "player_name": "妖刀",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://news.zhibo8.com/other/2023-09-19/650965bc44164native.htm",
+        "https://news.zhibo8.com/game/2023-09-19/650969d9a4145native.htm"
+      ],
+      "name": "2023 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2023:20230002:2:发育路:C9D941685D82271FE93B9D835B50BDBE"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2023,
+      "league_id": "20230002",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "A3CC4165FF162CA5177FF2B2A38C27C0",
+      "player_name": "一笙",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://news.zhibo8.com/other/2023-09-19/650965bc44164native.htm",
+        "https://news.zhibo8.com/game/2023-09-19/650969d9a4145native.htm"
+      ],
+      "name": "2023 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2023:20230002:2:游走:A3CC4165FF162CA5177FF2B2A38C27C0"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240001",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "A19CF9FA3907681E92FA3E685122A32A",
+      "player_name": "归期",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/5037913874367320.html",
+        "https://news.zhibo8.com/game/2024-05-25/66517ca69e083native.htm"
+      ],
+      "name": "2024 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2024:20240001:1:对抗路:A19CF9FA3907681E92FA3E685122A32A"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240001",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "32A60408B2D697ABC6F8F84919412C37",
+      "player_name": "小胖",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/5037913874367320.html",
+        "https://news.zhibo8.com/game/2024-05-25/66517ca69e083native.htm"
+      ],
+      "name": "2024 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2024:20240001:1:打野:32A60408B2D697ABC6F8F84919412C37"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240001",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "9D9BA884970D4843EBCBA67AE45DFB47",
+      "player_name": "向鱼",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/5037913874367320.html",
+        "https://news.zhibo8.com/game/2024-05-25/66517ca69e083native.htm"
+      ],
+      "name": "2024 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2024:20240001:1:中路:9D9BA884970D4843EBCBA67AE45DFB47"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240001",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "C9D941685D82271FE93B9D835B50BDBE",
+      "player_name": "妖刀",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/5037913874367320.html",
+        "https://news.zhibo8.com/game/2024-05-25/66517ca69e083native.htm"
+      ],
+      "name": "2024 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2024:20240001:1:发育路:C9D941685D82271FE93B9D835B50BDBE"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240001",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "2B8B4F16F808BA4F7BB5D862DBB85C89",
+      "player_name": "大帅",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://www.sina.cn/news/detail/5037913874367320.html",
+        "https://news.zhibo8.com/game/2024-05-25/66517ca69e083native.htm"
+      ],
+      "name": "2024 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2024:20240001:1:游走:2B8B4F16F808BA4F7BB5D862DBB85C89"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240001",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "8975B3F32EF8B562D51F79CCF10B9237",
+      "player_name": "轩染",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://www.sina.cn/news/detail/5037913874367320.html",
+        "https://news.zhibo8.com/game/2024-05-25/66517ca69e083native.htm"
+      ],
+      "name": "2024 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2024:20240001:2:对抗路:8975B3F32EF8B562D51F79CCF10B9237"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240001",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "B474B7B36B32E5F99E09D3ADC732F844",
+      "player_name": "钟意",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://www.sina.cn/news/detail/5037913874367320.html",
+        "https://news.zhibo8.com/game/2024-05-25/66517ca69e083native.htm"
+      ],
+      "name": "2024 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2024:20240001:2:打野:B474B7B36B32E5F99E09D3ADC732F844"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240001",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "6818B8E83EBAF33F8468BF4347669EA5",
+      "player_name": "长生",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://www.sina.cn/news/detail/5037913874367320.html",
+        "https://news.zhibo8.com/game/2024-05-25/66517ca69e083native.htm"
+      ],
+      "name": "2024 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2024:20240001:2:中路:6818B8E83EBAF33F8468BF4347669EA5"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240001",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://www.sina.cn/news/detail/5037913874367320.html",
+        "https://news.zhibo8.com/game/2024-05-25/66517ca69e083native.htm"
+      ],
+      "name": "2024 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2024:20240001:2:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240001",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "A3CC4165FF162CA5177FF2B2A38C27C0",
+      "player_name": "一笙",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sina.cn/news/detail/5037913874367320.html",
+        "https://news.zhibo8.com/game/2024-05-25/66517ca69e083native.htm"
+      ],
+      "name": "2024 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2024:20240001:2:游走:A3CC4165FF162CA5177FF2B2A38C27C0"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240002",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "8975B3F32EF8B562D51F79CCF10B9237",
+      "player_name": "轩染",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/628143141.html",
+        "https://bbs.hupu.com/628143169.html"
+      ],
+      "name": "2024 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2024:20240002:1:对抗路:8975B3F32EF8B562D51F79CCF10B9237"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240002",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "B474B7B36B32E5F99E09D3ADC732F844",
+      "player_name": "钟意",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/628143141.html",
+        "https://bbs.hupu.com/628143169.html"
+      ],
+      "name": "2024 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2024:20240002:1:打野:B474B7B36B32E5F99E09D3ADC732F844"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240002",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "6818B8E83EBAF33F8468BF4347669EA5",
+      "player_name": "长生",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/628143141.html",
+        "https://bbs.hupu.com/628143169.html"
+      ],
+      "name": "2024 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2024:20240002:1:中路:6818B8E83EBAF33F8468BF4347669EA5"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240002",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/628143141.html",
+        "https://bbs.hupu.com/628143169.html"
+      ],
+      "name": "2024 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2024:20240002:1:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240002",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "2B8B4F16F808BA4F7BB5D862DBB85C89",
+      "player_name": "大帅",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/628143141.html",
+        "https://bbs.hupu.com/628143169.html"
+      ],
+      "name": "2024 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2024:20240002:1:游走:2B8B4F16F808BA4F7BB5D862DBB85C89"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240002",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "81AEA3A32BA205D61F400FA612808490",
+      "player_name": "Fly",
+      "team_name": "济南RW侠",
+      "team_id": "10018",
+      "sources": [
+        "https://bbs.hupu.com/628143141.html",
+        "https://bbs.hupu.com/628143169.html"
+      ],
+      "name": "2024 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2024:20240002:2:对抗路:81AEA3A32BA205D61F400FA612808490"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240002",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "4A0A09289775D2E149FAC04A94E8E706",
+      "player_name": "今屿",
+      "team_name": "苏州KSG",
+      "team_id": "10005",
+      "sources": [
+        "https://bbs.hupu.com/628143141.html",
+        "https://bbs.hupu.com/628143169.html"
+      ],
+      "name": "2024 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2024:20240002:2:打野:4A0A09289775D2E149FAC04A94E8E706"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240002",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "7EF4118A3C301B7916337B8D71B8EFAE",
+      "player_name": "流浪",
+      "team_name": "苏州KSG",
+      "team_id": "10005",
+      "sources": [
+        "https://bbs.hupu.com/628143141.html",
+        "https://bbs.hupu.com/628143169.html"
+      ],
+      "name": "2024 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2024:20240002:2:中路:7EF4118A3C301B7916337B8D71B8EFAE"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240002",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "C9D941685D82271FE93B9D835B50BDBE",
+      "player_name": "妖刀",
+      "team_name": "苏州KSG",
+      "team_id": "10005",
+      "sources": [
+        "https://bbs.hupu.com/628143141.html",
+        "https://bbs.hupu.com/628143169.html"
+      ],
+      "name": "2024 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2024:20240002:2:发育路:C9D941685D82271FE93B9D835B50BDBE"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2024,
+      "league_id": "20240002",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "173D32D798D7CA169EB60BE1B0D4E4FB",
+      "player_name": "久酷",
+      "team_name": "苏州KSG",
+      "team_id": "10005",
+      "sources": [
+        "https://bbs.hupu.com/628143141.html",
+        "https://bbs.hupu.com/628143169.html"
+      ],
+      "name": "2024 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2024:20240002:2:游走:173D32D798D7CA169EB60BE1B0D4E4FB"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250001",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "0865521840D2F5DDD03F4B22983D3445",
+      "player_name": "花缘",
+      "team_name": "佛山DRG",
+      "team_id": "10016",
+      "sources": [
+        "https://bbs.hupu.com/632714801.html",
+        "https://www.sina.cn/news/detail/5168016862217043.html"
+      ],
+      "name": "2025 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2025:20250001:1:对抗路:0865521840D2F5DDD03F4B22983D3445"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250001",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "B474B7B36B32E5F99E09D3ADC732F844",
+      "player_name": "钟意",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/632714801.html",
+        "https://www.sina.cn/news/detail/5168016862217043.html"
+      ],
+      "name": "2025 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2025:20250001:1:打野:B474B7B36B32E5F99E09D3ADC732F844"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250001",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "6818B8E83EBAF33F8468BF4347669EA5",
+      "player_name": "长生",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/632714801.html",
+        "https://www.sina.cn/news/detail/5168016862217043.html"
+      ],
+      "name": "2025 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2025:20250001:1:中路:6818B8E83EBAF33F8468BF4347669EA5"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250001",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/632714801.html",
+        "https://www.sina.cn/news/detail/5168016862217043.html"
+      ],
+      "name": "2025 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2025:20250001:1:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250001",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "2B8B4F16F808BA4F7BB5D862DBB85C89",
+      "player_name": "大帅",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/632714801.html",
+        "https://www.sina.cn/news/detail/5168016862217043.html"
+      ],
+      "name": "2025 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2025:20250001:1:游走:2B8B4F16F808BA4F7BB5D862DBB85C89"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250001",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "8975B3F32EF8B562D51F79CCF10B9237",
+      "player_name": "轩染",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/632714801.html",
+        "https://www.sina.cn/news/detail/5168016862217043.html"
+      ],
+      "name": "2025 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2025:20250001:2:对抗路:8975B3F32EF8B562D51F79CCF10B9237"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250001",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "25F3601414420FAAA6AF31894941632F",
+      "player_name": "皖皖",
+      "team_name": "佛山DRG",
+      "team_id": "10016",
+      "sources": [
+        "https://bbs.hupu.com/632714801.html",
+        "https://www.sina.cn/news/detail/5168016862217043.html"
+      ],
+      "name": "2025 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2025:20250001:2:打野:25F3601414420FAAA6AF31894941632F"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250001",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "ADB82BF5551FB3F9C554082FD1C04C61",
+      "player_name": "听悦",
+      "team_name": "北京WB",
+      "team_id": "10003",
+      "sources": [
+        "https://bbs.hupu.com/632714801.html",
+        "https://www.sina.cn/news/detail/5168016862217043.html"
+      ],
+      "name": "2025 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2025:20250001:2:中路:ADB82BF5551FB3F9C554082FD1C04C61"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250001",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "891E14BB89089AB10610A3566750F687",
+      "player_name": "梦岚",
+      "team_name": "佛山DRG",
+      "team_id": "10016",
+      "sources": [
+        "https://bbs.hupu.com/632714801.html",
+        "https://www.sina.cn/news/detail/5168016862217043.html"
+      ],
+      "name": "2025 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2025:20250001:2:发育路:891E14BB89089AB10610A3566750F687"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250001",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "3C7573E251B73281A7DB690CBA3149C5",
+      "player_name": "四宝",
+      "team_name": "佛山DRG",
+      "team_id": "10016",
+      "sources": [
+        "https://bbs.hupu.com/632714801.html",
+        "https://www.sina.cn/news/detail/5168016862217043.html"
+      ],
+      "name": "2025 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2025:20250001:2:游走:3C7573E251B73281A7DB690CBA3149C5"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250002",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "8975B3F32EF8B562D51F79CCF10B9237",
+      "player_name": "轩染",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3686461222715393",
+        "https://www.sina.cn/news/detail/5210808830657076.html"
+      ],
+      "name": "2025 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2025:20250002:1:对抗路:8975B3F32EF8B562D51F79CCF10B9237"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250002",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "B474B7B36B32E5F99E09D3ADC732F844",
+      "player_name": "钟意",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3686461222715393",
+        "https://www.sina.cn/news/detail/5210808830657076.html"
+      ],
+      "name": "2025 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2025:20250002:1:打野:B474B7B36B32E5F99E09D3ADC732F844"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250002",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "6818B8E83EBAF33F8468BF4347669EA5",
+      "player_name": "长生",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3686461222715393",
+        "https://www.sina.cn/news/detail/5210808830657076.html"
+      ],
+      "name": "2025 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2025:20250002:1:中路:6818B8E83EBAF33F8468BF4347669EA5"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250002",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3686461222715393",
+        "https://www.sina.cn/news/detail/5210808830657076.html"
+      ],
+      "name": "2025 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2025:20250002:1:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250002",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "2B8B4F16F808BA4F7BB5D862DBB85C89",
+      "player_name": "大帅",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3686461222715393",
+        "https://www.sina.cn/news/detail/5210808830657076.html"
+      ],
+      "name": "2025 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2025:20250002:1:游走:2B8B4F16F808BA4F7BB5D862DBB85C89"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250002",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "A4F5BBC8EF3DE26F0DB66A63C1DCC954",
+      "player_name": "梓墨",
+      "team_name": "北京WB",
+      "team_id": "10003",
+      "sources": [
+        "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3686461222715393",
+        "https://www.sina.cn/news/detail/5210808830657076.html"
+      ],
+      "name": "2025 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2025:20250002:2:对抗路:A4F5BBC8EF3DE26F0DB66A63C1DCC954"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250002",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "32A60408B2D697ABC6F8F84919412C37",
+      "player_name": "小胖",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3686461222715393",
+        "https://www.sina.cn/news/detail/5210808830657076.html"
+      ],
+      "name": "2025 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2025:20250002:2:打野:32A60408B2D697ABC6F8F84919412C37"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250002",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "ADB82BF5551FB3F9C554082FD1C04C61",
+      "player_name": "听悦",
+      "team_name": "北京WB",
+      "team_id": "10003",
+      "sources": [
+        "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3686461222715393",
+        "https://www.sina.cn/news/detail/5210808830657076.html"
+      ],
+      "name": "2025 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2025:20250002:2:中路:ADB82BF5551FB3F9C554082FD1C04C61"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250002",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "B7CDD1A0F47574A6F7C827F9B7458C0D",
+      "player_name": "小雪",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3686461222715393",
+        "https://www.sina.cn/news/detail/5210808830657076.html"
+      ],
+      "name": "2025 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2025:20250002:2:发育路:B7CDD1A0F47574A6F7C827F9B7458C0D"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2025,
+      "league_id": "20250002",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "A3EEEB33392C25EF8AF8A8B9A11D7E61",
+      "player_name": "梦溪",
+      "team_name": "北京WB",
+      "team_id": "10003",
+      "sources": [
+        "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3686461222715393",
+        "https://www.sina.cn/news/detail/5210808830657076.html"
+      ],
+      "name": "2025 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2025:20250002:2:游走:A3EEEB33392C25EF8AF8A8B9A11D7E61"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260001",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "9812F03AAAACB2FF2406774412D2DF1E",
+      "player_name": "无言",
+      "team_name": "KSG",
+      "team_id": "10005",
+      "sources": [
+        "https://finance.sina.cn/2026-04-24/detail-inhvramw7900914.d.html?wm=3049_0015"
+      ],
+      "name": "2026 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2026:20260001:1:对抗路:9812F03AAAACB2FF2406774412D2DF1E"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260001",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "53959909EBDE5BBC545D547BA12CD4CC",
+      "player_name": "句号",
+      "team_name": "KSG",
+      "team_id": "10005",
+      "sources": [
+        "https://finance.sina.cn/2026-04-24/detail-inhvramw7900914.d.html?wm=3049_0015"
+      ],
+      "name": "2026 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2026:20260001:1:打野:53959909EBDE5BBC545D547BA12CD4CC"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260001",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "7EF4118A3C301B7916337B8D71B8EFAE",
+      "player_name": "流浪",
+      "team_name": "KSG",
+      "team_id": "10005",
+      "sources": [
+        "https://finance.sina.cn/2026-04-24/detail-inhvramw7900914.d.html?wm=3049_0015"
+      ],
+      "name": "2026 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2026:20260001:1:中路:7EF4118A3C301B7916337B8D71B8EFAE"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260001",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "37DFC806CF42EE40AD7D21A3FF0394B7",
+      "player_name": "道崽",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://finance.sina.cn/2026-04-24/detail-inhvramw7900914.d.html?wm=3049_0015"
+      ],
+      "name": "2026 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2026:20260001:1:发育路:37DFC806CF42EE40AD7D21A3FF0394B7"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260001",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "A3CC4165FF162CA5177FF2B2A38C27C0",
+      "player_name": "一笙",
+      "team_name": "KSG",
+      "team_id": "10005",
+      "sources": [
+        "https://finance.sina.cn/2026-04-24/detail-inhvramw7900914.d.html?wm=3049_0015"
+      ],
+      "name": "2026 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2026:20260001:1:游走:A3CC4165FF162CA5177FF2B2A38C27C0"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260001",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "7E1379DA0DE522674BE6D3D950792E19",
+      "player_name": "清清",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://finance.sina.cn/2026-04-24/detail-inhvramw7900914.d.html?wm=3049_0015"
+      ],
+      "name": "2026 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2026:20260001:2:对抗路:7E1379DA0DE522674BE6D3D950792E19"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260001",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "B61E31C87EB42BE852DEADE5273AB0DE",
+      "player_name": "暖阳",
+      "team_name": "北京WB",
+      "team_id": "10003",
+      "sources": [
+        "https://finance.sina.cn/2026-04-24/detail-inhvramw7900914.d.html?wm=3049_0015"
+      ],
+      "name": "2026 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2026:20260001:2:打野:B61E31C87EB42BE852DEADE5273AB0DE"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260001",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "B9134A31BCF50E4600D1DEDFB79A2735",
+      "player_name": "清融",
+      "team_name": "北京JDG",
+      "team_id": "10020",
+      "sources": [
+        "https://finance.sina.cn/2026-04-24/detail-inhvramw7900914.d.html?wm=3049_0015"
+      ],
+      "name": "2026 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2026:20260001:2:中路:B9134A31BCF50E4600D1DEDFB79A2735"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260001",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "F4512BCAF065E61596ADDFAEA811E1E2",
+      "player_name": "小屿",
+      "team_name": "KSG",
+      "team_id": "10005",
+      "sources": [
+        "https://finance.sina.cn/2026-04-24/detail-inhvramw7900914.d.html?wm=3049_0015"
+      ],
+      "name": "2026 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2026:20260001:2:发育路:F4512BCAF065E61596ADDFAEA811E1E2"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260001",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "7FA4DF2B38866F8E9E488D37EA31FEA3",
+      "player_name": "信",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://finance.sina.cn/2026-04-24/detail-inhvramw7900914.d.html?wm=3049_0015"
+      ],
+      "name": "2026 KPL 春季赛",
+      "season_order": 1,
+      "award_id": "season_selection:2026:20260001:2:游走:7FA4DF2B38866F8E9E488D37EA31FEA3"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260003",
+      "rank": 1,
+      "position": "对抗路",
+      "player_key": "E95F0D2DADA0BC7199DF173E56EB43EC",
+      "player_name": "萝卜",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://news.17173.com/content/09252026/185117610.shtml",
+        "https://m.zhibo8.cc/news/web/game/2026-09-25/6ab6171e19f5fnative.htm",
+        "https://news.zhibo8.com/game/2026-09-25/6ab617c6ce01anative.htm"
+      ],
+      "name": "2026 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2026:20260003:1:对抗路:E95F0D2DADA0BC7199DF173E56EB43EC"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260003",
+      "rank": 1,
+      "position": "打野",
+      "player_key": "32A60408B2D697ABC6F8F84919412C37",
+      "player_name": "小胖",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://news.17173.com/content/09252026/185117610.shtml",
+        "https://m.zhibo8.cc/news/web/game/2026-09-25/6ab6171e19f5fnative.htm",
+        "https://news.zhibo8.com/game/2026-09-25/6ab617c6ce01anative.htm"
+      ],
+      "name": "2026 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2026:20260003:1:打野:32A60408B2D697ABC6F8F84919412C37"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260003",
+      "rank": 1,
+      "position": "中路",
+      "player_key": "DEB3F79E30E4B8A9A36755A08CA98AFD",
+      "player_name": "鹤辞",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://news.17173.com/content/09252026/185117610.shtml",
+        "https://m.zhibo8.cc/news/web/game/2026-09-25/6ab6171e19f5fnative.htm",
+        "https://news.zhibo8.com/game/2026-09-25/6ab617c6ce01anative.htm"
+      ],
+      "name": "2026 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2026:20260003:1:中路:DEB3F79E30E4B8A9A36755A08CA98AFD"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260003",
+      "rank": 1,
+      "position": "发育路",
+      "player_key": "B7CDD1A0F47574A6F7C827F9B7458C0D",
+      "player_name": "小雪",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://news.17173.com/content/09252026/185117610.shtml",
+        "https://m.zhibo8.cc/news/web/game/2026-09-25/6ab6171e19f5fnative.htm",
+        "https://news.zhibo8.com/game/2026-09-25/6ab617c6ce01anative.htm"
+      ],
+      "name": "2026 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2026:20260003:1:发育路:B7CDD1A0F47574A6F7C827F9B7458C0D"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260003",
+      "rank": 1,
+      "position": "游走",
+      "player_key": "A7CA749AE227E70003392FAEC1543F9B",
+      "player_name": "涵",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://news.17173.com/content/09252026/185117610.shtml",
+        "https://m.zhibo8.cc/news/web/game/2026-09-25/6ab6171e19f5fnative.htm",
+        "https://news.zhibo8.com/game/2026-09-25/6ab617c6ce01anative.htm"
+      ],
+      "name": "2026 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2026:20260003:1:游走:A7CA749AE227E70003392FAEC1543F9B"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260003",
+      "rank": 2,
+      "position": "对抗路",
+      "player_key": "7E1379DA0DE522674BE6D3D950792E19",
+      "player_name": "清清",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://news.17173.com/content/09252026/185117610.shtml",
+        "https://m.zhibo8.cc/news/web/game/2026-09-25/6ab6171e19f5fnative.htm",
+        "https://news.zhibo8.com/game/2026-09-25/6ab617c6ce01anative.htm"
+      ],
+      "name": "2026 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2026:20260003:2:对抗路:7E1379DA0DE522674BE6D3D950792E19"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260003",
+      "rank": 2,
+      "position": "打野",
+      "player_key": "25F3601414420FAAA6AF31894941632F",
+      "player_name": "皖皖",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://news.17173.com/content/09252026/185117610.shtml",
+        "https://m.zhibo8.cc/news/web/game/2026-09-25/6ab6171e19f5fnative.htm",
+        "https://news.zhibo8.com/game/2026-09-25/6ab617c6ce01anative.htm"
+      ],
+      "name": "2026 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2026:20260003:2:打野:25F3601414420FAAA6AF31894941632F"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260003",
+      "rank": 2,
+      "position": "中路",
+      "player_key": "DA45D588FCE4E4AD2F8E817EA4629B32",
+      "player_name": "紫幻",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://news.17173.com/content/09252026/185117610.shtml",
+        "https://m.zhibo8.cc/news/web/game/2026-09-25/6ab6171e19f5fnative.htm",
+        "https://news.zhibo8.com/game/2026-09-25/6ab617c6ce01anative.htm"
+      ],
+      "name": "2026 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2026:20260003:2:中路:DA45D588FCE4E4AD2F8E817EA4629B32"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260003",
+      "rank": 2,
+      "position": "发育路",
+      "player_key": "37DFC806CF42EE40AD7D21A3FF0394B7",
+      "player_name": "道崽",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://news.17173.com/content/09252026/185117610.shtml",
+        "https://m.zhibo8.cc/news/web/game/2026-09-25/6ab6171e19f5fnative.htm",
+        "https://news.zhibo8.com/game/2026-09-25/6ab617c6ce01anative.htm"
+      ],
+      "name": "2026 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2026:20260003:2:发育路:37DFC806CF42EE40AD7D21A3FF0394B7"
+    },
+    {
+      "award_type": "season_selection",
+      "year": 2026,
+      "league_id": "20260003",
+      "rank": 2,
+      "position": "游走",
+      "player_key": "7FA4DF2B38866F8E9E488D37EA31FEA3",
+      "player_name": "信",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://news.17173.com/content/09252026/185117610.shtml",
+        "https://m.zhibo8.cc/news/web/game/2026-09-25/6ab6171e19f5fnative.htm",
+        "https://news.zhibo8.com/game/2026-09-25/6ab617c6ce01anative.htm"
+      ],
+      "name": "2026 KPL 夏季赛",
+      "season_order": 2,
+      "award_id": "season_selection:2026:20260003:2:游走:7FA4DF2B38866F8E9E488D37EA31FEA3"
+    },
+    {
+      "award_type": "legacy_annual_selection",
+      "year": 2017,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "A552A28278B83C89BC2AB49D287CCF74",
+      "player_name": "AT／阿泰",
+      "team_name": "XQ",
+      "team_id": "10017",
+      "sources": [
+        "https://www.sohu.com/a/219810033_100087854"
+      ],
+      "name": "2017 年度",
+      "season_order": 0,
+      "award_id": "legacy_annual_selection:2017::None::A552A28278B83C89BC2AB49D287CCF74"
+    },
+    {
+      "award_type": "legacy_annual_selection",
+      "year": 2017,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "lp:ChenGui",
+      "player_name": "辰鬼",
+      "team_name": "AS仙阁",
+      "team_id": "L:Asgard Xiange",
+      "sources": [
+        "https://www.sohu.com/a/219810033_100087854"
+      ],
+      "name": "2017 年度",
+      "season_order": 0,
+      "award_id": "legacy_annual_selection:2017::None::lp:ChenGui"
+    },
+    {
+      "award_type": "legacy_annual_selection",
+      "year": 2017,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "lp:LaoShuai",
+      "player_name": "老帅",
+      "team_name": "AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://www.sohu.com/a/219810033_100087854"
+      ],
+      "name": "2017 年度",
+      "season_order": 0,
+      "award_id": "legacy_annual_selection:2017::None::lp:LaoShuai"
+    },
+    {
+      "award_type": "legacy_annual_selection",
+      "year": 2017,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "81AEA3A32BA205D61F400FA612808490",
+      "player_name": "Fly",
+      "team_name": "QGhappy",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sohu.com/a/219810033_100087854"
+      ],
+      "name": "2017 年度",
+      "season_order": 0,
+      "award_id": "legacy_annual_selection:2017::None::81AEA3A32BA205D61F400FA612808490"
+    },
+    {
+      "award_type": "legacy_annual_selection",
+      "year": 2017,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "A25A35A18EE5DC93117789871D929E83",
+      "player_name": "Cat",
+      "team_name": "QGhappy",
+      "team_id": "10001",
+      "sources": [
+        "https://www.sohu.com/a/219810033_100087854"
+      ],
+      "name": "2017 年度",
+      "season_order": 0,
+      "award_id": "legacy_annual_selection:2017::None::A25A35A18EE5DC93117789871D929E83"
+    },
+    {
+      "award_type": "legacy_annual_selection",
+      "year": 2018,
+      "league_id": "",
+      "rank": null,
+      "position": "双边路",
+      "player_key": "81AEA3A32BA205D61F400FA612808490",
+      "player_name": "Fly",
+      "team_name": "QGhappy",
+      "team_id": "10001",
+      "sources": [
+        "https://k.sina.cn/article_6472869750_181d0277600100pvn9.html"
+      ],
+      "name": "2018 年度",
+      "season_order": 0,
+      "award_id": "legacy_annual_selection:2018::None:双边路:81AEA3A32BA205D61F400FA612808490"
+    },
+    {
+      "award_type": "legacy_annual_selection",
+      "year": 2018,
+      "league_id": "",
+      "rank": null,
+      "position": "双边路",
+      "player_key": "lp:6.6",
+      "player_name": "六点六",
+      "team_name": "BA黑凤梨",
+      "team_id": "10004",
+      "sources": [
+        "https://k.sina.cn/article_6472869750_181d0277600100pvn9.html"
+      ],
+      "name": "2018 年度",
+      "season_order": 0,
+      "award_id": "legacy_annual_selection:2018::None:双边路:lp:6.6"
+    },
+    {
+      "award_type": "legacy_annual_selection",
+      "year": 2018,
+      "league_id": "",
+      "rank": null,
+      "position": "打野",
+      "player_key": "F1BCCA006C3701F765FD5D8AE9DC349F",
+      "player_name": "虔诚",
+      "team_name": "RNG.M",
+      "team_id": "10009",
+      "sources": [
+        "https://k.sina.cn/article_6472869750_181d0277600100pvn9.html"
+      ],
+      "name": "2018 年度",
+      "season_order": 0,
+      "award_id": "legacy_annual_selection:2018::None:打野:F1BCCA006C3701F765FD5D8AE9DC349F"
+    },
+    {
+      "award_type": "legacy_annual_selection",
+      "year": 2018,
+      "league_id": "",
+      "rank": null,
+      "position": "中路",
+      "player_key": "919D5E5E2A9039A5E7393859C9B4E012",
+      "player_name": "久诚",
+      "team_name": "Hero久竞",
+      "team_id": "10007",
+      "sources": [
+        "https://k.sina.cn/article_6472869750_181d0277600100pvn9.html"
+      ],
+      "name": "2018 年度",
+      "season_order": 0,
+      "award_id": "legacy_annual_selection:2018::None:中路:919D5E5E2A9039A5E7393859C9B4E012"
+    },
+    {
+      "award_type": "legacy_annual_selection",
+      "year": 2018,
+      "league_id": "",
+      "rank": null,
+      "position": "辅助",
+      "player_key": "lp:770",
+      "player_name": "770",
+      "team_name": "BA黑凤梨",
+      "team_id": "10004",
+      "sources": [
+        "https://k.sina.cn/article_6472869750_181d0277600100pvn9.html"
+      ],
+      "name": "2018 年度",
+      "season_order": 0,
+      "award_id": "legacy_annual_selection:2018::None:辅助:lp:770"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2019,
+      "league_id": "",
+      "rank": null,
+      "position": "对抗路",
+      "player_key": "81AEA3A32BA205D61F400FA612808490",
+      "player_name": "Fly",
+      "team_name": "QGhappy",
+      "team_id": "10001",
+      "sources": [
+        "https://sports.sina.com.cn/esports/2020-01-06/doc-iihnzhha0764759.shtml"
+      ],
+      "name": "2019 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2019::None:对抗路:81AEA3A32BA205D61F400FA612808490"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2019,
+      "league_id": "",
+      "rank": null,
+      "position": "打野",
+      "player_key": "6317ACA4810A9CE2501FA24B0050C02F",
+      "player_name": "花海",
+      "team_name": "eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://sports.sina.com.cn/esports/2020-01-06/doc-iihnzhha0764759.shtml"
+      ],
+      "name": "2019 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2019::None:打野:6317ACA4810A9CE2501FA24B0050C02F"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2019,
+      "league_id": "",
+      "rank": null,
+      "position": "中路",
+      "player_key": "lp:LaoShuai",
+      "player_name": "老帅",
+      "team_name": "AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://sports.sina.com.cn/esports/2020-01-06/doc-iihnzhha0764759.shtml"
+      ],
+      "name": "2019 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2019::None:中路:lp:LaoShuai"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2019,
+      "league_id": "",
+      "rank": null,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://sports.sina.com.cn/esports/2020-01-06/doc-iihnzhha0764759.shtml"
+      ],
+      "name": "2019 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2019::None:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2019,
+      "league_id": "",
+      "rank": null,
+      "position": "游走",
+      "player_key": "lp:770",
+      "player_name": "770",
+      "team_name": "QGhappy",
+      "team_id": "10001",
+      "sources": [
+        "https://sports.sina.com.cn/esports/2020-01-06/doc-iihnzhha0764759.shtml"
+      ],
+      "name": "2019 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2019::None:游走:lp:770"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2020,
+      "league_id": "",
+      "rank": null,
+      "position": "对抗路",
+      "player_key": "7E1379DA0DE522674BE6D3D950792E19",
+      "player_name": "清清",
+      "team_name": "深圳DYG",
+      "team_id": "10008",
+      "sources": [
+        "https://wanplus.cn/article/329852.html",
+        "https://news.zhibo8.com/game/2021-01-25/600e7a22e20e5.htm"
+      ],
+      "name": "2020 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2020::None:对抗路:7E1379DA0DE522674BE6D3D950792E19"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2020,
+      "league_id": "",
+      "rank": null,
+      "position": "打野",
+      "player_key": "B61E31C87EB42BE852DEADE5273AB0DE",
+      "player_name": "暖阳",
+      "team_name": "北京WB.TS",
+      "team_id": "10003",
+      "sources": [
+        "https://wanplus.cn/article/329852.html",
+        "https://news.zhibo8.com/game/2021-01-25/600e7a22e20e5.htm"
+      ],
+      "name": "2020 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2020::None:打野:B61E31C87EB42BE852DEADE5273AB0DE"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2020,
+      "league_id": "",
+      "rank": null,
+      "position": "中路",
+      "player_key": "6D24B00C1B9E76BCA81D5D7A01DEA2FB",
+      "player_name": "笑影",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://wanplus.cn/article/329852.html",
+        "https://news.zhibo8.com/game/2021-01-25/600e7a22e20e5.htm"
+      ],
+      "name": "2020 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2020::None:中路:6D24B00C1B9E76BCA81D5D7A01DEA2FB"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2020,
+      "league_id": "",
+      "rank": null,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://wanplus.cn/article/329852.html",
+        "https://news.zhibo8.com/game/2021-01-25/600e7a22e20e5.htm"
+      ],
+      "name": "2020 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2020::None:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2020,
+      "league_id": "",
+      "rank": null,
+      "position": "游走",
+      "player_key": "6D54271544D17B374436D7189EEBC522",
+      "player_name": "阿豆",
+      "team_name": "北京WB.TS",
+      "team_id": "10003",
+      "sources": [
+        "https://wanplus.cn/article/329852.html",
+        "https://news.zhibo8.com/game/2021-01-25/600e7a22e20e5.htm"
+      ],
+      "name": "2020 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2020::None:游走:6D54271544D17B374436D7189EEBC522"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2021,
+      "league_id": "",
+      "rank": null,
+      "position": "对抗路",
+      "player_key": "98562D49FEF03808BFF786C0123E84AC",
+      "player_name": "坦然",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://news.zhibo8.com/game/2022-01-16/61e42810e10d6.htm"
+      ],
+      "name": "2021 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2021::None:对抗路:98562D49FEF03808BFF786C0123E84AC"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2021,
+      "league_id": "",
+      "rank": null,
+      "position": "打野",
+      "player_key": "6317ACA4810A9CE2501FA24B0050C02F",
+      "player_name": "花海",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://news.zhibo8.com/game/2022-01-16/61e42810e10d6.htm"
+      ],
+      "name": "2021 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2021::None:打野:6317ACA4810A9CE2501FA24B0050C02F"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2021,
+      "league_id": "",
+      "rank": null,
+      "position": "中路",
+      "player_key": "B9134A31BCF50E4600D1DEDFB79A2735",
+      "player_name": "清融",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://news.zhibo8.com/game/2022-01-16/61e42810e10d6.htm"
+      ],
+      "name": "2021 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2021::None:中路:B9134A31BCF50E4600D1DEDFB79A2735"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2021,
+      "league_id": "",
+      "rank": null,
+      "position": "发育路",
+      "player_key": "B85FF8B85DEC3E142B8FD38CF06AE36F",
+      "player_name": "钎城",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://news.zhibo8.com/game/2022-01-16/61e42810e10d6.htm"
+      ],
+      "name": "2021 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2021::None:发育路:B85FF8B85DEC3E142B8FD38CF06AE36F"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2021,
+      "league_id": "",
+      "rank": null,
+      "position": "游走",
+      "player_key": "6A3F17E8187CCCAB514B6BE9A8F7C209",
+      "player_name": "子阳",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://news.zhibo8.com/game/2022-01-16/61e42810e10d6.htm"
+      ],
+      "name": "2021 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2021::None:游走:6A3F17E8187CCCAB514B6BE9A8F7C209"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2022,
+      "league_id": "",
+      "rank": null,
+      "position": "对抗路",
+      "player_key": "98562D49FEF03808BFF786C0123E84AC",
+      "player_name": "坦然",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.sohu.com/a/629949864_100256134"
+      ],
+      "name": "2022 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2022::None:对抗路:98562D49FEF03808BFF786C0123E84AC"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2022,
+      "league_id": "",
+      "rank": null,
+      "position": "打野",
+      "player_key": "6317ACA4810A9CE2501FA24B0050C02F",
+      "player_name": "花海",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.sohu.com/a/629949864_100256134"
+      ],
+      "name": "2022 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2022::None:打野:6317ACA4810A9CE2501FA24B0050C02F"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2022,
+      "league_id": "",
+      "rank": null,
+      "position": "中路",
+      "player_key": "B9134A31BCF50E4600D1DEDFB79A2735",
+      "player_name": "清融",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.sohu.com/a/629949864_100256134"
+      ],
+      "name": "2022 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2022::None:中路:B9134A31BCF50E4600D1DEDFB79A2735"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2022,
+      "league_id": "",
+      "rank": null,
+      "position": "发育路",
+      "player_key": "E2DA8DAFB90822DA6DA39C6FC40C4172",
+      "player_name": "易峥",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.sohu.com/a/629949864_100256134"
+      ],
+      "name": "2022 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2022::None:发育路:E2DA8DAFB90822DA6DA39C6FC40C4172"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2022,
+      "league_id": "",
+      "rank": null,
+      "position": "游走",
+      "player_key": "6A3F17E8187CCCAB514B6BE9A8F7C209",
+      "player_name": "子阳",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.sohu.com/a/629949864_100256134"
+      ],
+      "name": "2022 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2022::None:游走:6A3F17E8187CCCAB514B6BE9A8F7C209"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2023,
+      "league_id": "",
+      "rank": null,
+      "position": "对抗路",
+      "player_key": "7E1379DA0DE522674BE6D3D950792E19",
+      "player_name": "清清",
+      "team_name": "广州TTG",
+      "team_id": "10017",
+      "sources": [
+        "https://weibo.com/6074356560/4989826266308385",
+        "https://www.admin5.com/article/20240116/1034432.shtml"
+      ],
+      "name": "2023 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2023::None:对抗路:7E1379DA0DE522674BE6D3D950792E19"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2023,
+      "league_id": "",
+      "rank": null,
+      "position": "打野",
+      "player_key": "32A60408B2D697ABC6F8F84919412C37",
+      "player_name": "小胖",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://weibo.com/6074356560/4989826266308385",
+        "https://www.admin5.com/article/20240116/1034432.shtml"
+      ],
+      "name": "2023 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2023::None:打野:32A60408B2D697ABC6F8F84919412C37"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2023,
+      "league_id": "",
+      "rank": null,
+      "position": "中路",
+      "player_key": "9D9BA884970D4843EBCBA67AE45DFB47",
+      "player_name": "向鱼",
+      "team_name": "重庆狼队",
+      "team_id": "10001",
+      "sources": [
+        "https://weibo.com/6074356560/4989826266308385",
+        "https://www.admin5.com/article/20240116/1034432.shtml"
+      ],
+      "name": "2023 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2023::None:中路:9D9BA884970D4843EBCBA67AE45DFB47"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2023,
+      "league_id": "",
+      "rank": null,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://weibo.com/6074356560/4989826266308385",
+        "https://www.admin5.com/article/20240116/1034432.shtml"
+      ],
+      "name": "2023 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2023::None:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2023,
+      "league_id": "",
+      "rank": null,
+      "position": "游走",
+      "player_key": "A25A35A18EE5DC93117789871D929E83",
+      "player_name": "Cat",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://weibo.com/6074356560/4989826266308385",
+        "https://www.admin5.com/article/20240116/1034432.shtml"
+      ],
+      "name": "2023 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2023::None:游走:A25A35A18EE5DC93117789871D929E83"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2024,
+      "league_id": "",
+      "rank": null,
+      "position": "对抗路",
+      "player_key": "8975B3F32EF8B562D51F79CCF10B9237",
+      "player_name": "轩染",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://csgo.5eplay.com/article/2501134of96e"
+      ],
+      "name": "2024 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2024::None:对抗路:8975B3F32EF8B562D51F79CCF10B9237"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2024,
+      "league_id": "",
+      "rank": null,
+      "position": "打野",
+      "player_key": "B474B7B36B32E5F99E09D3ADC732F844",
+      "player_name": "钟意",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://csgo.5eplay.com/article/2501134of96e"
+      ],
+      "name": "2024 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2024::None:打野:B474B7B36B32E5F99E09D3ADC732F844"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2024,
+      "league_id": "",
+      "rank": null,
+      "position": "中路",
+      "player_key": "6818B8E83EBAF33F8468BF4347669EA5",
+      "player_name": "长生",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://csgo.5eplay.com/article/2501134of96e"
+      ],
+      "name": "2024 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2024::None:中路:6818B8E83EBAF33F8468BF4347669EA5"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2024,
+      "league_id": "",
+      "rank": null,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://csgo.5eplay.com/article/2501134of96e"
+      ],
+      "name": "2024 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2024::None:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2024,
+      "league_id": "",
+      "rank": null,
+      "position": "游走",
+      "player_key": "2B8B4F16F808BA4F7BB5D862DBB85C89",
+      "player_name": "大帅",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://csgo.5eplay.com/article/2501134of96e"
+      ],
+      "name": "2024 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2024::None:游走:2B8B4F16F808BA4F7BB5D862DBB85C89"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2025,
+      "league_id": "",
+      "rank": null,
+      "position": "对抗路",
+      "player_key": "8975B3F32EF8B562D51F79CCF10B9237",
+      "player_name": "轩染",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/636696779.html",
+        "https://www.sina.cn/news/detail/5251122445162285.html",
+        "https://www.sina.cn/news/detail/5251125498349503.html",
+        "https://www.sina.cn/news/detail/5251127583179291.html"
+      ],
+      "name": "2025 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2025::None:对抗路:8975B3F32EF8B562D51F79CCF10B9237"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2025,
+      "league_id": "",
+      "rank": null,
+      "position": "打野",
+      "player_key": "B474B7B36B32E5F99E09D3ADC732F844",
+      "player_name": "钟意",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/636696779.html",
+        "https://www.sina.cn/news/detail/5251122445162285.html",
+        "https://www.sina.cn/news/detail/5251125498349503.html",
+        "https://www.sina.cn/news/detail/5251127583179291.html"
+      ],
+      "name": "2025 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2025::None:打野:B474B7B36B32E5F99E09D3ADC732F844"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2025,
+      "league_id": "",
+      "rank": null,
+      "position": "中路",
+      "player_key": "6818B8E83EBAF33F8468BF4347669EA5",
+      "player_name": "长生",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/636696779.html",
+        "https://www.sina.cn/news/detail/5251122445162285.html",
+        "https://www.sina.cn/news/detail/5251125498349503.html",
+        "https://www.sina.cn/news/detail/5251127583179291.html"
+      ],
+      "name": "2025 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2025::None:中路:6818B8E83EBAF33F8468BF4347669EA5"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2025,
+      "league_id": "",
+      "rank": null,
+      "position": "发育路",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/636696779.html",
+        "https://www.sina.cn/news/detail/5251122445162285.html",
+        "https://www.sina.cn/news/detail/5251125498349503.html",
+        "https://www.sina.cn/news/detail/5251127583179291.html"
+      ],
+      "name": "2025 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2025::None:发育路:924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "annual_selection",
+      "year": 2025,
+      "league_id": "",
+      "rank": null,
+      "position": "游走",
+      "player_key": "2B8B4F16F808BA4F7BB5D862DBB85C89",
+      "player_name": "大帅",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://bbs.hupu.com/636696779.html",
+        "https://www.sina.cn/news/detail/5251122445162285.html",
+        "https://www.sina.cn/news/detail/5251125498349503.html",
+        "https://www.sina.cn/news/detail/5251127583179291.html"
+      ],
+      "name": "2025 年度",
+      "season_order": 0,
+      "award_id": "annual_selection:2025::None:游走:2B8B4F16F808BA4F7BB5D862DBB85C89"
+    },
+    {
+      "award_type": "annual_best",
+      "year": 2019,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "A25A35A18EE5DC93117789871D929E83",
+      "player_name": "Cat",
+      "team_name": "eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://sports.sina.com.cn/esports/2020-01-06/doc-iihnzhha0764759.shtml"
+      ],
+      "name": "2019 年度",
+      "season_order": 0,
+      "award_id": "annual_best:2019::None::A25A35A18EE5DC93117789871D929E83"
+    },
+    {
+      "award_type": "annual_best",
+      "year": 2020,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "B61E31C87EB42BE852DEADE5273AB0DE",
+      "player_name": "暖阳",
+      "team_name": "北京WB.TS",
+      "team_id": "10003",
+      "sources": [
+        "https://news.zhibo8.com/game/2021-01-25/600e7a22e20e5.htm"
+      ],
+      "name": "2020 年度",
+      "season_order": 0,
+      "award_id": "annual_best:2020::None::B61E31C87EB42BE852DEADE5273AB0DE"
+    },
+    {
+      "award_type": "annual_best",
+      "year": 2021,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "6317ACA4810A9CE2501FA24B0050C02F",
+      "player_name": "花海",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://news.zhibo8.com/game/2022-01-16/61e42810e10d6.htm"
+      ],
+      "name": "2021 年度",
+      "season_order": 0,
+      "award_id": "annual_best:2021::None::6317ACA4810A9CE2501FA24B0050C02F"
+    },
+    {
+      "award_type": "annual_best",
+      "year": 2022,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "6317ACA4810A9CE2501FA24B0050C02F",
+      "player_name": "花海",
+      "team_name": "武汉eStarPro",
+      "team_id": "10006",
+      "sources": [
+        "https://www.sohu.com/a/629949864_100256134"
+      ],
+      "name": "2022 年度",
+      "season_order": 0,
+      "award_id": "annual_best:2022::None::6317ACA4810A9CE2501FA24B0050C02F"
+    },
+    {
+      "award_type": "annual_best",
+      "year": 2023,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://weibo.com/6074356560/4989826266308385",
+        "https://www.admin5.com/article/20240116/1034432.shtml"
+      ],
+      "name": "2023 年度",
+      "season_order": 0,
+      "award_id": "annual_best:2023::None::924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "annual_best",
+      "year": 2024,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://csgo.5eplay.com/article/2501134of96e"
+      ],
+      "name": "2024 年度",
+      "season_order": 0,
+      "award_id": "annual_best:2024::None::924F7C93F262FC99443B7C27E9A3D6AA"
+    },
+    {
+      "award_type": "annual_best",
+      "year": 2025,
+      "league_id": "",
+      "rank": null,
+      "position": "",
+      "player_key": "924F7C93F262FC99443B7C27E9A3D6AA",
+      "player_name": "一诺",
+      "team_name": "成都AG超玩会",
+      "team_id": "10027",
+      "sources": [
+        "https://www.sina.cn/news/detail/5251130338844369.html"
+      ],
+      "name": "2025 年度",
+      "season_order": 0,
+      "award_id": "annual_best:2025::None::924F7C93F262FC99443B7C27E9A3D6AA"
+    }
+  ]
+}

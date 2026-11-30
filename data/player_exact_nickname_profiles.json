@@ -1,0 +1,865 @@
+{
+  "note": "Exact recorded nickname is the only identity rule requested by the user. New profiles contain no invented real name, role, hero or statistics. Distinct nicknames remain separate pending later alias research; raw source IDs are preserved.",
+  "merges": [
+    {
+      "name": "Cat",
+      "alias_key": "13144430391414966058",
+      "canonical_key": "A25A35A18EE5DC93117789871D929E83",
+      "source_openid": "13144430391414966058"
+    },
+    {
+      "name": "Cat",
+      "alias_key": "lp:Cat",
+      "canonical_key": "A25A35A18EE5DC93117789871D929E83"
+    },
+    {
+      "name": "KK",
+      "alias_key": "13A9C772A1C4B7C6435A26F9609F35B8",
+      "canonical_key": "569DD373CDE41D1F2E4575D370304725",
+      "source_openid": "13A9C772A1C4B7C6435A26F9609F35B8"
+    },
+    {
+      "name": "Ming",
+      "alias_key": "lp:Ming",
+      "canonical_key": "D8FC7AD6484F38686489D0870B217B5E"
+    },
+    {
+      "name": "Ming",
+      "alias_key": "B:4353",
+      "canonical_key": "D8FC7AD6484F38686489D0870B217B5E"
+    },
+    {
+      "name": "Wolf",
+      "alias_key": "wp:28444",
+      "canonical_key": "lp:Wolf"
+    },
+    {
+      "name": "乐乐",
+      "alias_key": "1F7128DED0987F92C0BEDE8E80CEE3B0",
+      "canonical_key": "7977936C523F7C3A455C567106921CC4",
+      "source_openid": "1F7128DED0987F92C0BEDE8E80CEE3B0"
+    },
+    {
+      "name": "九月",
+      "alias_key": "55833AAED46B1045AFE756BA8C0B4F07",
+      "canonical_key": "2A5E5F2CCBC300E9EE7466A31B075EBB",
+      "source_openid": "55833AAED46B1045AFE756BA8C0B4F07"
+    },
+    {
+      "name": "呆呆",
+      "alias_key": "BC0352ACF4ABEB15A678D3084FFDE373",
+      "canonical_key": "6E268FD3AAC0826AFAE6BA4D13DB32C9",
+      "source_openid": "BC0352ACF4ABEB15A678D3084FFDE373"
+    },
+    {
+      "name": "小寒",
+      "alias_key": "4B0976EE5323F2FA514B717A035E3C65",
+      "canonical_key": "6677ABCD70AC1CC2D69832F12798F166",
+      "source_openid": "4B0976EE5323F2FA514B717A035E3C65"
+    },
+    {
+      "name": "小智",
+      "alias_key": "594B7248379B4A6748CE696D506ECC53",
+      "canonical_key": "F6F7F6E86FF0DF5B9B880A65672E2EC5",
+      "source_openid": "594B7248379B4A6748CE696D506ECC53"
+    },
+    {
+      "name": "浩然",
+      "alias_key": "wp:26416",
+      "canonical_key": "lp:浩然"
+    }
+  ],
+  "new_profiles": [
+    {
+      "name": "13",
+      "player_key": "nick:3fdba35f04dc8c462986",
+      "evidence_game_id": "O:34406913_22_1573292961",
+      "evidence_team_id": "10001",
+      "evidence_source": "official"
+    },
+    {
+      "name": "ACE",
+      "player_key": "nick:bd006b42bb31cb6dc966",
+      "evidence_game_id": "O:84738561_70_1562991676",
+      "evidence_team_id": "10015",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Ab",
+      "player_key": "nick:025b5573cb68f3af8b09",
+      "evidence_game_id": "L:340:1",
+      "evidence_team_id": "10016",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "Best",
+      "player_key": "nick:c47d21c643c02c57d23e",
+      "evidence_game_id": "L:22:1",
+      "evidence_team_id": "L:LionKing Gaming",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "C",
+      "player_key": "nick:6b23c0d5f35d1b11f9b6",
+      "evidence_game_id": "L:38:1",
+      "evidence_team_id": "10020",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "CH",
+      "player_key": "nick:6890c837e9a8e887d651",
+      "evidence_game_id": "O:35062273_31_1594891825",
+      "evidence_team_id": "10015",
+      "evidence_source": "official"
+    },
+    {
+      "name": "COLA",
+      "player_key": "nick:6a3ff41ee4babaa2167a",
+      "evidence_game_id": "O:84738561_70_1562991676",
+      "evidence_team_id": "10015",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Chen",
+      "player_key": "nick:4b248d1d7982566b50eb",
+      "evidence_game_id": "O:235733505_10_1577350036",
+      "evidence_team_id": "10021",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Evil",
+      "player_key": "nick:50bf80da81cf93a98faa",
+      "evidence_game_id": "O:235733505_13_1577358636",
+      "evidence_team_id": "10029",
+      "evidence_source": "official"
+    },
+    {
+      "name": "FK",
+      "player_key": "nick:dc7563b8bbed2c929ed4",
+      "evidence_game_id": "L:53:1",
+      "evidence_team_id": "10017",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "Flare",
+      "player_key": "nick:38e9b86f2bcdf9a93d34",
+      "evidence_game_id": "O:84738561_36_1562750058",
+      "evidence_team_id": "10024",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Guang",
+      "player_key": "nick:79685cb09d22da0e3295",
+      "evidence_game_id": "O:235733505_13_1577358636",
+      "evidence_team_id": "10029",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Hamzzi",
+      "player_key": "nick:84d175e5a94734b5f024",
+      "evidence_game_id": "O:84738561_36_1562750058",
+      "evidence_team_id": "10024",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Hico",
+      "player_key": "nick:e83598196f51089a77ea",
+      "evidence_game_id": "O:34406913_20_1572765085",
+      "evidence_team_id": "10020",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Jun",
+      "player_key": "nick:b27fd46ed1b694901445",
+      "evidence_game_id": "O:235733505_13_1577358636",
+      "evidence_team_id": "10029",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Legendary",
+      "player_key": "nick:c80b041f5d1d11574f40",
+      "evidence_game_id": "L:255:1",
+      "evidence_team_id": "L:WeFun",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "Leng",
+      "player_key": "nick:2f21ccb58c4228f519fd",
+      "evidence_game_id": "L:31:1",
+      "evidence_team_id": "10020",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "MA",
+      "player_key": "nick:f0055891f09fff4839b3",
+      "evidence_game_id": "O:420282881_18_1588768937",
+      "evidence_team_id": "10007",
+      "evidence_source": "official"
+    },
+    {
+      "name": "MTS",
+      "player_key": "nick:90d1407051f0e195df5c",
+      "evidence_game_id": "O:84738561_36_1562750058",
+      "evidence_team_id": "10021",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Master",
+      "player_key": "nick:a2bb34780af80cf92faf",
+      "evidence_game_id": "L:328:1",
+      "evidence_team_id": "10017",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "Merryday",
+      "player_key": "nick:8227a82cfd8b48c68123",
+      "evidence_game_id": "O:84738561_36_1562750058",
+      "evidence_team_id": "10024",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Mf",
+      "player_key": "nick:1bf15676776be083f7e0",
+      "evidence_game_id": "O:35062273_61_1595154879",
+      "evidence_team_id": "10032",
+      "evidence_source": "official"
+    },
+    {
+      "name": "MidHeart",
+      "player_key": "nick:35b3e7def7f9f587b6bc",
+      "evidence_game_id": "O:84738561_36_1562750058",
+      "evidence_team_id": "10024",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Msir",
+      "player_key": "nick:83d1c3e3661970eac172",
+      "evidence_game_id": "O:235733505_13_1577358636",
+      "evidence_team_id": "10029",
+      "evidence_source": "official"
+    },
+    {
+      "name": "MyJun",
+      "player_key": "nick:f840abc579ecdb64081d",
+      "evidence_game_id": "O:84738561_36_1562750058",
+      "evidence_team_id": "10021",
+      "evidence_source": "official"
+    },
+    {
+      "name": "NI",
+      "player_key": "nick:75820ecdef3de41d8858",
+      "evidence_game_id": "L:9:1",
+      "evidence_team_id": "10020",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "Night",
+      "player_key": "nick:4e9f8db8242b57e72e00",
+      "evidence_game_id": "O:84738561_124_1563527587",
+      "evidence_team_id": "10011",
+      "evidence_source": "official"
+    },
+    {
+      "name": "OvO",
+      "player_key": "nick:d71aad2fcd83532cba1b",
+      "evidence_game_id": "O:34406944_37_1553085187",
+      "evidence_team_id": "10020",
+      "evidence_source": "official"
+    },
+    {
+      "name": "PoPo",
+      "player_key": "nick:8dee6e911411d93002b1",
+      "evidence_game_id": "L:896:4",
+      "evidence_team_id": "L:Game Over",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "QF",
+      "player_key": "nick:71d0abbee75a7249d721",
+      "evidence_game_id": "O:35062273_61_1595154879",
+      "evidence_team_id": "10032",
+      "evidence_source": "official"
+    },
+    {
+      "name": "QY",
+      "player_key": "nick:7a599ff1052e7c7fe757",
+      "evidence_game_id": "O:35062273_31_1594891825",
+      "evidence_team_id": "10015",
+      "evidence_source": "official"
+    },
+    {
+      "name": "RainMan",
+      "player_key": "nick:d911c3b1b567d3505d91",
+      "evidence_game_id": "O:84738561_36_1562750058",
+      "evidence_team_id": "10021",
+      "evidence_source": "official"
+    },
+    {
+      "name": "SeeK",
+      "player_key": "nick:8e60839d40be6638440c",
+      "evidence_game_id": "O:84738561_47_1562819112",
+      "evidence_team_id": "10026",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Sign",
+      "player_key": "nick:0c9618e9849a62c68ff5",
+      "evidence_game_id": "O:84738561_36_1562750058",
+      "evidence_team_id": "10024",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Star",
+      "player_key": "nick:e357d396871d10121ee7",
+      "evidence_game_id": "O:34406913_30_1573377705",
+      "evidence_team_id": "10006",
+      "evidence_source": "official"
+    },
+    {
+      "name": "TaiZ",
+      "player_key": "nick:b1716d5a60a5d745d603",
+      "evidence_game_id": "O:35062273_54_1595069257",
+      "evidence_team_id": "10012",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Tension",
+      "player_key": "nick:b53069a838043f0c7437",
+      "evidence_game_id": "O:84738561_47_1562819112",
+      "evidence_team_id": "10026",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Wuchen",
+      "player_key": "nick:6855f1f461329ea16ae5",
+      "evidence_game_id": "O:118293024_40_1556716865",
+      "evidence_team_id": "10018",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Xian",
+      "player_key": "nick:a8294052c696c3552f86",
+      "evidence_game_id": "O:84738561_47_1562819112",
+      "evidence_team_id": "10026",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Xiaoqi",
+      "player_key": "nick:d4dc3663789f868decd9",
+      "evidence_game_id": "O:35062273_54_1595069257",
+      "evidence_team_id": "10012",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Yueli",
+      "player_key": "nick:b2a9f163432f9a3ed174",
+      "evidence_game_id": "O:84738561_62_1562922730",
+      "evidence_team_id": "10026",
+      "evidence_source": "official"
+    },
+    {
+      "name": "Zen",
+      "player_key": "nick:44cf6bf504501273a975",
+      "evidence_game_id": "O:84738561_63_1562925289",
+      "evidence_team_id": "10026",
+      "evidence_source": "official"
+    },
+    {
+      "name": "koko",
+      "player_key": "nick:de34ddf5af5bcbda0219",
+      "evidence_game_id": "W:58390",
+      "evidence_team_id": "10002",
+      "evidence_source": "wanplus"
+    },
+    {
+      "name": "s686",
+      "player_key": "nick:6719062dba44cce5f2f6",
+      "evidence_game_id": "O:35062273_54_1595069257",
+      "evidence_team_id": "10012",
+      "evidence_source": "official"
+    },
+    {
+      "name": "一天",
+      "player_key": "nick:5448481f38a4f90889db",
+      "evidence_game_id": "O:118293024_45_1556780928",
+      "evidence_team_id": "10005",
+      "evidence_source": "official"
+    },
+    {
+      "name": "一歌",
+      "player_key": "nick:382516bfe6303fe2df69",
+      "evidence_game_id": "L:382:1",
+      "evidence_team_id": "L:Asgard Xiange",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "七夏",
+      "player_key": "nick:8551851407f7ed4ba5c0",
+      "evidence_game_id": "O:34406913_10_1568905055",
+      "evidence_team_id": "10010",
+      "evidence_source": "official"
+    },
+    {
+      "name": "七杀",
+      "player_key": "nick:c41125e4afaed55f6b4f",
+      "evidence_game_id": "O:118293024_43_1553325367",
+      "evidence_team_id": "10017",
+      "evidence_source": "official"
+    },
+    {
+      "name": "久君",
+      "player_key": "nick:227e4ae7821420601f56",
+      "evidence_game_id": "O:34406913_34_1568549517",
+      "evidence_team_id": "10007",
+      "evidence_source": "official"
+    },
+    {
+      "name": "久年",
+      "player_key": "nick:be692ce0107d33ba2261",
+      "evidence_game_id": "O:118293024_12_1551868207",
+      "evidence_team_id": "10007",
+      "evidence_source": "official"
+    },
+    {
+      "name": "久星",
+      "player_key": "nick:eddaa4758cfeebc67a63",
+      "evidence_game_id": "O:118292993_4_1572527493",
+      "evidence_team_id": "10007",
+      "evidence_source": "official"
+    },
+    {
+      "name": "倾城",
+      "player_key": "nick:90a86d0c495dfa39ef1f",
+      "evidence_game_id": "O:118293024_31_1553077610",
+      "evidence_team_id": "10008",
+      "evidence_source": "official"
+    },
+    {
+      "name": "兔子",
+      "player_key": "nick:02ea6e1b01e9fc5220d0",
+      "evidence_game_id": "L:75:1",
+      "evidence_team_id": "10027",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "六点六",
+      "player_key": "nick:59d7c1940d06e1b68573",
+      "evidence_game_id": "O:34406944_15_1551877985",
+      "evidence_team_id": "10004",
+      "evidence_source": "official"
+    },
+    {
+      "name": "兽兽",
+      "player_key": "nick:5a61aa6b834afa9a3f7c",
+      "evidence_game_id": "O:118292993_25_1568371677",
+      "evidence_team_id": "10005",
+      "evidence_source": "official"
+    },
+    {
+      "name": "兽神",
+      "player_key": "nick:d809e37162309e2389b3",
+      "evidence_game_id": "L:101:1",
+      "evidence_team_id": "10006",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "冷瞳",
+      "player_key": "nick:13ad0de01023f9ee9377",
+      "evidence_game_id": "O:34406944_21_1552207955",
+      "evidence_team_id": "10020",
+      "evidence_source": "official"
+    },
+    {
+      "name": "包子",
+      "player_key": "nick:787d89bb2ba8a2c6d2e2",
+      "evidence_game_id": "O:386728449_13_1590240023",
+      "evidence_team_id": "10006",
+      "evidence_source": "official"
+    },
+    {
+      "name": "南木",
+      "player_key": "nick:05d436617d66ca49a681",
+      "evidence_game_id": "O:118293024_16_1551961726",
+      "evidence_team_id": "10008",
+      "evidence_source": "official"
+    },
+    {
+      "name": "吴勉",
+      "player_key": "nick:0e8148354dbbeac0b03e",
+      "evidence_game_id": "O:34406913_11_1568283182",
+      "evidence_team_id": "10020",
+      "evidence_source": "official"
+    },
+    {
+      "name": "堪阳",
+      "player_key": "nick:c9b9648b23ce4272c90f",
+      "evidence_game_id": "O:118293024_2_1553680228",
+      "evidence_team_id": "10002",
+      "evidence_source": "official"
+    },
+    {
+      "name": "夏末",
+      "player_key": "nick:5da65e2989a0dd9e8beb",
+      "evidence_game_id": "L:388:1",
+      "evidence_team_id": "L:WeFun",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "天一",
+      "player_key": "nick:9630b9e22150d0088c1c",
+      "evidence_game_id": "L:376:1",
+      "evidence_team_id": "L:WeFun",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "孤意",
+      "player_key": "nick:4234fe53a97f16c58b98",
+      "evidence_game_id": "O:34406913_11_1568283182",
+      "evidence_team_id": "10020",
+      "evidence_source": "official"
+    },
+    {
+      "name": "孤者",
+      "player_key": "nick:83dd2c0e272795aed004",
+      "evidence_game_id": "L:139:1",
+      "evidence_team_id": "10005",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "小J",
+      "player_key": "nick:d09ecfe16f4f683ca106",
+      "evidence_game_id": "O:488047105_4_1628068411",
+      "evidence_team_id": "10034",
+      "evidence_source": "official"
+    },
+    {
+      "name": "小九",
+      "player_key": "nick:7c9cb5b2aab396aa8333",
+      "evidence_game_id": "O:386728449_50_1585397851",
+      "evidence_team_id": "10006",
+      "evidence_source": "official"
+    },
+    {
+      "name": "小剑",
+      "player_key": "nick:397d38e1b24ebc99f94a",
+      "evidence_game_id": "W:58456",
+      "evidence_team_id": "10004",
+      "evidence_source": "wanplus"
+    },
+    {
+      "name": "小暖",
+      "player_key": "nick:280549023cd6e301a117",
+      "evidence_game_id": "O:34406913_93_1570972600",
+      "evidence_team_id": "10002",
+      "evidence_source": "official"
+    },
+    {
+      "name": "小飞",
+      "player_key": "nick:59a2a13f187e7692ad9f",
+      "evidence_game_id": "L:135:1",
+      "evidence_team_id": "10027",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "彬哥",
+      "player_key": "nick:ec1bf2670a04bedafe0d",
+      "evidence_game_id": "L:258:1",
+      "evidence_team_id": "L:DavidLoman Club",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "怒怼",
+      "player_key": "nick:5d125f90b1c63f8dc0e6",
+      "evidence_game_id": "L:178:1",
+      "evidence_team_id": "10008",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "惜言",
+      "player_key": "nick:e7cf6123d1a70a3bdb11",
+      "evidence_game_id": "O:34406913_34_1568549517",
+      "evidence_team_id": "10009",
+      "evidence_source": "official"
+    },
+    {
+      "name": "无痕",
+      "player_key": "nick:21abaa3911b95947478f",
+      "evidence_game_id": "W:58390",
+      "evidence_team_id": "10002",
+      "evidence_source": "wanplus"
+    },
+    {
+      "name": "晴一",
+      "player_key": "nick:c411c013aedfaaf5f422",
+      "evidence_game_id": "O:34406944_17_1552652658",
+      "evidence_team_id": "10005",
+      "evidence_source": "official"
+    },
+    {
+      "name": "林一然",
+      "player_key": "nick:259fabba0fc27a61755f",
+      "evidence_game_id": "L:510:1",
+      "evidence_team_id": "10010",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "樱飒",
+      "player_key": "nick:b10e770ad7a0755b2d0b",
+      "evidence_game_id": "O:118292993_16_1568208558",
+      "evidence_team_id": "10010",
+      "evidence_source": "official"
+    },
+    {
+      "name": "气势",
+      "player_key": "nick:88a618d2aee2fd58f791",
+      "evidence_game_id": "O:118292993_14_1568204067",
+      "evidence_team_id": "10016",
+      "evidence_source": "official"
+    },
+    {
+      "name": "江陵",
+      "player_key": "nick:2797743573c2a41ef066",
+      "evidence_game_id": "O:34406944_21_1551952263",
+      "evidence_team_id": "10019",
+      "evidence_source": "official"
+    },
+    {
+      "name": "汤浪",
+      "player_key": "nick:6cd7e5f524267c524048",
+      "evidence_game_id": "L:178:1",
+      "evidence_team_id": "10008",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "沉",
+      "player_key": "nick:bbc732bca43640606493",
+      "evidence_game_id": "O:420282881_19_1584612159",
+      "evidence_team_id": "10002",
+      "evidence_source": "official"
+    },
+    {
+      "name": "洛阳",
+      "player_key": "nick:03b03c1ef4170aee9213",
+      "evidence_game_id": "O:34406944_5_1552485609",
+      "evidence_team_id": "10004",
+      "evidence_source": "official"
+    },
+    {
+      "name": "浅笑",
+      "player_key": "nick:2b5c376cc8e34bb0bbbf",
+      "evidence_game_id": "L:35:1",
+      "evidence_team_id": "L:BAY WAY STAR",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "深海",
+      "player_key": "nick:d16725cb63477eabbe87",
+      "evidence_game_id": "O:118293024_5_1556099367",
+      "evidence_team_id": "10008",
+      "evidence_source": "official"
+    },
+    {
+      "name": "炽",
+      "player_key": "nick:6cb54a4a4ef4ddf64a9f",
+      "evidence_game_id": "L:16:1",
+      "evidence_team_id": "L:Miracle Union",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "特特",
+      "player_key": "nick:e52609639c7e80cde77a",
+      "evidence_game_id": "O:34406944_57_1554534746",
+      "evidence_team_id": "10019",
+      "evidence_source": "official"
+    },
+    {
+      "name": "白羽",
+      "player_key": "nick:9a2db40131e6680601d6",
+      "evidence_game_id": "O:34406944_53_1554471088",
+      "evidence_team_id": "10009",
+      "evidence_source": "official"
+    },
+    {
+      "name": "百年",
+      "player_key": "nick:2464dae5d7367820d044",
+      "evidence_game_id": "L:50:1",
+      "evidence_team_id": "L:SuperViper",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "神男",
+      "player_key": "nick:88b4895fde5b6fb8d177",
+      "evidence_game_id": "L:14:1",
+      "evidence_team_id": "L:Asgard Xiange",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "稳健",
+      "player_key": "nick:752a14b3f6a7f3e97b0f",
+      "evidence_game_id": "L:30:1",
+      "evidence_team_id": "L:Asgard Xiange",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "空",
+      "player_key": "nick:2f8267a89ad55e6b6ccc",
+      "evidence_game_id": "O:34406944_19_1552202189",
+      "evidence_team_id": "10020",
+      "evidence_source": "official"
+    },
+    {
+      "name": "纪九",
+      "player_key": "nick:1a22a7e86450e3e6ab6a",
+      "evidence_game_id": "L:474:1",
+      "evidence_team_id": "10017",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "纵横",
+      "player_key": "nick:538d7aadec30f1a6a305",
+      "evidence_game_id": "L:2:1",
+      "evidence_team_id": "10027",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "肥墩",
+      "player_key": "nick:cccd9895bbf898e327b9",
+      "evidence_game_id": "L:777:1",
+      "evidence_team_id": "10016",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "胖墩",
+      "player_key": "nick:cafe52f09fe548f7349b",
+      "evidence_game_id": "O:118293024_24_1552138973",
+      "evidence_team_id": "10016",
+      "evidence_source": "official"
+    },
+    {
+      "name": "芥蒂",
+      "player_key": "nick:122acea20fdb0f5a43cb",
+      "evidence_game_id": "O:34406944_12_1552126219",
+      "evidence_team_id": "10017",
+      "evidence_source": "official"
+    },
+    {
+      "name": "苡诚",
+      "player_key": "nick:72a3b73e1bc03529b5f8",
+      "evidence_game_id": "L:3:1",
+      "evidence_team_id": "10017",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "茶",
+      "player_key": "nick:7e005ba311f86fa76eb0",
+      "evidence_game_id": "O:34406944_2_1552046800",
+      "evidence_team_id": "10005",
+      "evidence_source": "official"
+    },
+    {
+      "name": "荒年",
+      "player_key": "nick:8872a71ccabe49f8e280",
+      "evidence_game_id": "L:6:1",
+      "evidence_team_id": "L:SuperViper",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "落叶",
+      "player_key": "nick:3ce777d39b5e8fb51bdf",
+      "evidence_game_id": "O:34406913_10_1568905055",
+      "evidence_team_id": "10002",
+      "evidence_source": "official"
+    },
+    {
+      "name": "薄荷",
+      "player_key": "nick:ae506736a67ba7f29f0e",
+      "evidence_game_id": "L:304:1",
+      "evidence_team_id": "L:Star Club",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "走秀",
+      "player_key": "nick:561ce0b497cff98697c4",
+      "evidence_game_id": "L:36:1",
+      "evidence_team_id": "L:LionKing Gaming",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "趴趴熊",
+      "player_key": "nick:3638c0e8a73d915dcc75",
+      "evidence_game_id": "O:34406944_21_1552207955",
+      "evidence_team_id": "10020",
+      "evidence_source": "official"
+    },
+    {
+      "name": "轩泽",
+      "player_key": "nick:7d5e60388647aad989b1",
+      "evidence_game_id": "O:420282881_42_1584883015",
+      "evidence_team_id": "10007",
+      "evidence_source": "official"
+    },
+    {
+      "name": "迷魂",
+      "player_key": "nick:c2f4f2748af4e85cc9eb",
+      "evidence_game_id": "L:36:1",
+      "evidence_team_id": "L:LionKing Gaming",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "逍遥",
+      "player_key": "nick:ddb2711379655e616d2a",
+      "evidence_game_id": "W:58456",
+      "evidence_team_id": "10019",
+      "evidence_source": "wanplus"
+    },
+    {
+      "name": "逸",
+      "player_key": "nick:1bb7e6e505fcd04aae88",
+      "evidence_game_id": "O:34406944_19_1552202189",
+      "evidence_team_id": "10020",
+      "evidence_source": "official"
+    },
+    {
+      "name": "道尔",
+      "player_key": "nick:62ee8ceb1944ebb1768c",
+      "evidence_game_id": "W:58456",
+      "evidence_team_id": "10019",
+      "evidence_source": "wanplus"
+    },
+    {
+      "name": "采臣",
+      "player_key": "nick:5c855330ecb57de6abb1",
+      "evidence_game_id": "L:2:1",
+      "evidence_team_id": "10027",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "阿可",
+      "player_key": "nick:dc7a13797ced58c3e4fe",
+      "evidence_game_id": "L:759:1",
+      "evidence_team_id": "10007",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "阿斗",
+      "player_key": "nick:9952feed14c13e2a5b79",
+      "evidence_game_id": "O:118293024_24_1555840147",
+      "evidence_team_id": "10009",
+      "evidence_source": "official"
+    },
+    {
+      "name": "阿纯",
+      "player_key": "nick:db832dbce33d966bfea5",
+      "evidence_game_id": "L:5:1",
+      "evidence_team_id": "L:Star Club",
+      "evidence_source": "liquipedia"
+    },
+    {
+      "name": "飞飞",
+      "player_key": "nick:62b5ced7cdf72beedae0",
+      "evidence_game_id": "L:37:1",
+      "evidence_team_id": "L:Miracle Union",
+      "evidence_source": "liquipedia"
+    }
+  ]
+}

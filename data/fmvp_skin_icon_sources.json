@@ -1,0 +1,118 @@
+[
+  {
+    "league_id": "L:Honor of Kings Champion Cup/2018",
+    "hero": "花木兰",
+    "skin": "冠军飞将",
+    "path": "/assets/honours/skins/154-6.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/154/154-smallskin-6.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "L:Honor of Kings Champion Cup/2018/Winter",
+    "hero": "干将莫邪",
+    "skin": "久胜战神",
+    "path": "/assets/honours/skins/182-4.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/182/182-smallskin-4.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "20190003",
+    "hero": "貂蝉",
+    "skin": "猫影幻舞",
+    "path": "/assets/honours/skins/141-6.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/141/141-smallskin-6.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "20190006",
+    "hero": "曜",
+    "skin": "云鹰飞将",
+    "path": "/assets/honours/skins/522-3.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/522/522-smallskin-3.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "20200003",
+    "hero": "镜",
+    "skin": "炽阳神光",
+    "path": "/assets/honours/skins/531-3.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/531/531-smallskin-3.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "20200005",
+    "hero": "西施",
+    "skin": "游龙清影",
+    "path": "/assets/honours/skins/523-4.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/523/523-smallskin-4.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "20210003",
+    "hero": "马超",
+    "skin": "无双飞将",
+    "path": "/assets/honours/skins/518-4.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/518/518-smallskin-4.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "20210005",
+    "hero": "吕布",
+    "skin": "怒海麟威",
+    "path": "/assets/honours/skins/123-8.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/123/123-smallskin-8.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "20220003",
+    "hero": "东皇太一",
+    "skin": "灼幽烈阳",
+    "path": "/assets/honours/skins/187-4.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/187/187-smallskin-4.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "W:1121",
+    "hero": "澜",
+    "skin": "逐花归海",
+    "path": "/assets/honours/skins/528-5.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/528/528-smallskin-5.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "20230003",
+    "hero": "裴擒虎",
+    "skin": "祥瑞亨通",
+    "path": "/assets/honours/skins/502-8.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/502/502-smallskin-8.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "20230004",
+    "hero": "公孙离",
+    "skin": "云诺千山",
+    "path": "/assets/honours/skins/199-9.jpg",
+    "source": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/199/199-smallskin-9.jpg",
+    "index_source": "https://pvp.qq.com/web201605/js/herolist.json"
+  },
+  {
+    "league_id": "20240003",
+    "hero": "王昭君",
+    "skin": "长夜焕生",
+    "path": "/assets/honours/skins/wangzhaojun-poster.jpg",
+    "source": "https://fs.img4399.com/youpai/upload/23924092026/01/21/14_G6GIvi.1024x472.jpg",
+    "reference": "https://bbs.4399.cn/thread-view-tid-51825327",
+    "view_box": "260 20 225 225",
+    "note": "官方公告海报，在页面通过 SVG viewBox 取头部区域，源图未重绘。"
+  },
+  {
+    "league_id": "20240004",
+    "hero": "大司命",
+    "skin": "意贯长戈",
+    "path": "/assets/honours/skins/dasiming-poster.jpg",
+    "source": "https://fs.img4399.com/youpai/upload/24853052026/07/09/06_Rko8gJ.1024x472.jpg",
+    "reference": "https://bbs.4399.cn/thread-view-tid-53424681",
+    "view_box": "290 15 235 235",
+    "note": "官方公告海报，在页面通过 SVG viewBox 取头部区域，源图未重绘。"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "league_id": "L:King Pro League/2016/Fall",
+    "asset": "/assets/leagues/2016-kpl-fall.jpg",
+    "kind": "2016 KPL总决赛宣传图，作为该赛季赛事视觉",
+    "source_title": "2016 KPL总决赛海报",
+    "source_url": "https://www.18183.com/yxzjol/201612/757380.html",
+    "image_url": "https://img.18183.com/uploads/allimg/161214/36-161214101126.jpg%40q_80"
+  },
+  {
+    "league_id": "L:King Pro League/2017/Spring",
+    "asset": "/assets/leagues/2017-kpl-spring.jpg",
+    "kind": "2017 KPL春季赛总决赛宣传图，保留赛事标识",
+    "source_title": "7月8日决战上海滩 王者荣耀KPL总决赛进入倒计时",
+    "source_url": "https://www.18183.com/yxzjol/201707/886451.html",
+    "image_url": "https://img.18183.com/uploads/allimg/170704/36-1FF4104935.jpg"
+  },
+  {
+    "league_id": "L:King Pro League/2017/Fall",
+    "asset": "/assets/leagues/2017-kpl-fall.jpg",
+    "kind": "2017 KPL秋季赛视觉海报",
+    "source_title": "王者荣耀周边商城试营业开售（含2017 KPL秋季赛视觉）",
+    "source_url": "https://news.17173.com/z/pvp/content/09132017/115322399_3.shtml",
+    "image_url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/PsXoAAblzCvEDqr.jpg"
+  },
+  {
+    "league_id": "L:Honor of Kings Champion Cup/2017",
+    "asset": "/assets/leagues/2017-champion-cup.jpg",
+    "kind": "2017冠军杯官方赛事报道配图（冠军主题图）",
+    "source_title": "2017冠军杯暨暑期盛典圆满结束 QGhappy王者降临",
+    "source_url": "https://www.18183.com/yxzjol/201708/921093.html",
+    "image_url": "https://img.18183.com/uploads/allimg/170821/36-1FR1100R8.jpg"
+  },
+  {
+    "league_id": "L:King Pro League/2018/Spring",
+    "asset": "/assets/leagues/2018-kpl-spring.png",
+    "kind": "2018 KPL春季赛主视觉",
+    "source_title": "KPL发布2018春季赛主视觉图（报道官方微博发布）",
+    "source_url": "https://www.sohu.com/a/219932859_100028047",
+    "image_url": "https://img1.mydrivers.com/img/20180320/fdf3e5057dfe45a8bf6d23b9f35762b1.png"
+  },
+  {
+    "league_id": "L:King Pro League/2018/Fall",
+    "asset": "/assets/leagues/2018-kpl-fall.png",
+    "kind": "从官方合作方虎牙2018品牌资料中的秋季赛标识裁切",
+    "source_title": "2018虎牙品牌合作资料（含2018 KPL秋季赛总决赛视觉及赛季标识）",
+    "source_url": "https://hd.huya.com/pc/contactUs/resource/2019huya_new02.pdf",
+    "image_url": "https://hd.huya.com/pc/contactUs/resource/2019huya_new02.pdf"
+  },
+  {
+    "league_id": "L:Honor of Kings Champion Cup/2018",
+    "asset": "/assets/leagues/2018-champion-cup.jpg",
+    "kind": "2018王者荣耀冠军杯赛事主视觉",
+    "source_title": "2018 Honor of Kings Champion Cup Poster",
+    "source_url": "https://www.ourplay.net/find/detail/153961",
+    "image_url": "https://cdn.ourplay.net/xspace/news/1682386869757976.jpg"
+  },
+  {
+    "league_id": "L:Honor of Kings Champion Cup/2018/Winter",
+    "asset": "/assets/leagues/2018-winter-champion-cup.jpg",
+    "kind": "腾讯官方赛事图片接口的2018冬季冠军杯视觉",
+    "source_title": "腾讯官方 EData 赛事图片接口",
+    "source_url": "https://res.edata.qq.com/sgame/static/images/league/20180001.jpg",
+    "image_url": "https://res.edata.qq.com/sgame/static/images/league/20180001.jpg"
+  },
+  {
+    "league_id": "W:1121",
+    "asset": "/assets/leagues/2022-kic.png",
+    "kind": "2022 KIC官方赛事主视觉",
+    "source_title": "Honor of Kings official global news (KIC 2022 visual)",
+    "source_url": "https://www.honorofkings.com/br/news-detail.html",
+    "image_url": "https://sg-hok.playerinfinite.com/cms/nrft/doc/parse/22fc8702-9944-4893-9ff3-4bb9fe9659ad_html_ffb80d9195f05066.png"
+  }
+]

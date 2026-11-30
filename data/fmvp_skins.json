@@ -1,0 +1,107 @@
+{
+  "_note": "按赛事记录 FMVP 定制皮肤；已上线显示皮肤名，未上线显示官方已选英雄。只列有 FMVP 专属皮肤/已公布选英雄的赛事。来源见 source 字段。",
+  "L:Honor of Kings Champion Cup/2018": {
+    "hero": "花木兰",
+    "skin": "冠军飞将",
+    "released": true,
+    "source": "https://www.sina.cn/news/detail/5330682458669822.html"
+  },
+  "L:Honor of Kings Champion Cup/2018/Winter": {
+    "hero": "干将莫邪",
+    "skin": "久胜战神",
+    "released": true,
+    "source": "https://www.weibo.com/6074356560/P8Dcfg4WC"
+  },
+  "20190003": {
+    "hero": "貂蝉",
+    "skin": "猫影幻舞",
+    "released": true,
+    "source": "https://sina.cn/news/detail/5330320074474006.html"
+  },
+  "20190006": {
+    "hero": "曜",
+    "skin": "云鹰飞将",
+    "released": true,
+    "source": "https://www.weibo.com/6074356560/P8Dcfg4WC"
+  },
+  "20200003": {
+    "hero": "镜",
+    "skin": "炽阳神光",
+    "released": true,
+    "source": "https://weibo.com/ttarticle/p/show?id=2309405111169307246693"
+  },
+  "20200005": {
+    "hero": "西施",
+    "skin": "游龙清影",
+    "released": true,
+    "source": "https://www.weibo.com/6074356560/P8Dcfg4WC"
+  },
+  "20210003": {
+    "hero": "马超",
+    "skin": "无双飞将",
+    "released": true,
+    "source": "https://weibo.com/ttarticle/p/show?id=2309405111169307246693"
+  },
+  "20210005": {
+    "hero": "吕布",
+    "skin": "怒海麟威",
+    "released": true,
+    "source": "https://www.weibo.com/6074356560/P8Dcfg4WC"
+  },
+  "20220003": {
+    "hero": "东皇太一",
+    "skin": "灼幽烈阳",
+    "released": true,
+    "source": "https://www.weibo.com/6074356560/P8Dcfg4WC"
+  },
+  "W:1121": {
+    "hero": "澜",
+    "skin": "逐花归海",
+    "released": true,
+    "source": "https://www.sina.cn/news/detail/4983212893275027.html"
+  },
+  "20230003": {
+    "hero": "裴擒虎",
+    "skin": "祥瑞亨通",
+    "released": true,
+    "source": "https://www.weibo.com/5698023579/5124126702308638"
+  },
+  "20230004": {
+    "hero": "公孙离",
+    "skin": "云诺千山",
+    "released": true,
+    "source": "https://www.sina.cn/news/detail/5151330667599220.html"
+  },
+  "20240003": {
+    "hero": "王昭君",
+    "skin": "长夜焕生",
+    "released": true,
+    "source": "https://www.taptap.cn/moment/763487287748069646"
+  },
+  "20240004": {
+    "hero": "大司命",
+    "skin": "意贯长戈",
+    "released": true,
+    "source": "https://a.4399.cn/gg/53424681_85014.html"
+  },
+  "20250003": {
+    "hero": "戈娅",
+    "released": false,
+    "source": "https://sina.cn/news/detail/5230840218911592.html"
+  },
+  "20250004": {
+    "hero": "铠",
+    "released": false,
+    "source": "https://news.17173.com/content/01042026/154732911.shtml"
+  },
+  "20260002": {
+    "hero": "钟馗",
+    "released": false,
+    "source": "https://www.sina.cn/news/detail/5301877685358051.html"
+  },
+  "20260004": {
+    "hero": "司空震",
+    "released": false,
+    "source": "北京WB王者荣耀分部赛后公告（2026-11-15）：https://sina.cn/news/detail/5365305371002921.html"
+  }
+}

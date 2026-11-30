@@ -1,0 +1,431 @@
+{
+  "_note": "队徽按历史名称和战队档案 ID 核验；2016–2018 旧队徽优先用同期 17173/官方战队公告图；后期名称用腾讯赛事资料库对应战队 ID 队徽。没有把 TS 旧标与 WB 新标混用。KS.YTG 沿用 YTG 队标。 QG Happy（带空格）映射到 2018 QG 旧标；AS 仙阁历史显示名映射到 2016 同期资料中的黑底白标。",
+  "logos": [
+    {
+      "team_id": "10016",
+      "name": "GK",
+      "icon": "/assets/team-icons/17173-2018-gk.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10008",
+      "name": "JC",
+      "icon": "/assets/team-icons/17173-2018-jc.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10008",
+      "name": "JC Gaming",
+      "icon": "/assets/team-icons/17173-2018-jc.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10007",
+      "name": "Hero久竞",
+      "icon": "/assets/team-icons/17173-2018-hero.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10007",
+      "name": "Team Hero",
+      "icon": "/assets/team-icons/17173-2018-hero.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10017",
+      "name": "XQ",
+      "icon": "/assets/team-icons/17173-2018-xq.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10017",
+      "name": "X-Quest",
+      "icon": "/assets/team-icons/17173-2018-xq.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10017",
+      "name": "广州TTG.XQ",
+      "icon": "/assets/team-icons/17173-2018-xq.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10006",
+      "name": "eStarPro",
+      "icon": "/assets/team-icons/17173-2018-estar.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10006",
+      "name": "eStar Pro",
+      "icon": "/assets/team-icons/17173-2018-estar.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10002",
+      "name": "EDward Gaming",
+      "icon": "/assets/team-icons/17173-2018-edg-m.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10002",
+      "name": "EDG.M",
+      "icon": "/assets/team-icons/17173-2018-edg-m.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10004",
+      "name": "Black Ananas",
+      "icon": "/assets/team-icons/17173-2018-ba.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10009",
+      "name": "RNG.M",
+      "icon": "/assets/team-icons/17173-2018-rng-m.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10009",
+      "name": "Royal Never Give Up",
+      "icon": "/assets/team-icons/17173-2018-rng-m.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10001",
+      "name": "QGhappy",
+      "icon": "/assets/team-icons/17173-2018-qg.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10001",
+      "name": "重庆QGhappy",
+      "icon": "/assets/team-icons/17173-2018-qg.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10005",
+      "name": "YTG Gaming",
+      "icon": "/assets/team-icons/17173-2018-ytg.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10005",
+      "name": "YTG",
+      "icon": "/assets/team-icons/17173-2018-ytg.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10027",
+      "name": "AG Super Play",
+      "icon": "/assets/team-icons/17173-2018-ag.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10027",
+      "name": "AG超玩会",
+      "icon": "/assets/team-icons/17173-2018-ag.png",
+      "source": "17173 2018 KPL 春季赛专题；图标与战队名直接相邻，保留原透明底并裁去透明边",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "10005",
+      "name": "苏州KSG",
+      "icon": "/assets/team-icons/tencent-10005.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10005.png"
+    },
+    {
+      "team_id": "10007",
+      "name": "南京Hero久竞",
+      "icon": "/assets/team-icons/tencent-10007.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10007.png"
+    },
+    {
+      "team_id": "10016",
+      "name": "佛山GK",
+      "icon": "/assets/team-icons/tencent-10016.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10016.png"
+    },
+    {
+      "team_id": "10016",
+      "name": "Gank Gaming",
+      "icon": "/assets/team-icons/tencent-10016.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10016.png"
+    },
+    {
+      "team_id": "10031",
+      "name": "杭州LGD大鹅",
+      "icon": "/assets/team-icons/tencent-10031.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10031.png"
+    },
+    {
+      "team_id": "10031",
+      "name": "LGD大鹅",
+      "icon": "/assets/team-icons/tencent-10031.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10031.png"
+    },
+    {
+      "team_id": "10018",
+      "name": "RW侠",
+      "icon": "/assets/team-icons/tencent-10018.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10018.png"
+    },
+    {
+      "team_id": "10018",
+      "name": "Rogue Warriors",
+      "icon": "/assets/team-icons/tencent-10018.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10018.png"
+    },
+    {
+      "team_id": "10020",
+      "name": "VG",
+      "icon": "/assets/team-icons/tencent-10020.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10020.png"
+    },
+    {
+      "team_id": "10020",
+      "name": "厦门VG",
+      "icon": "/assets/team-icons/tencent-10020.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10020.png"
+    },
+    {
+      "team_id": "10020",
+      "name": "VG Hero of Winner",
+      "icon": "/assets/team-icons/tencent-10020.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10020.png"
+    },
+    {
+      "team_id": "10028",
+      "name": "TES",
+      "icon": "/assets/team-icons/tencent-10028.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10028.png"
+    },
+    {
+      "team_id": "10032",
+      "name": "MTG",
+      "icon": "/assets/team-icons/tencent-10032.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10032.png"
+    },
+    {
+      "team_id": "10010",
+      "name": "WE",
+      "icon": "/assets/team-icons/tencent-10010.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10010.png"
+    },
+    {
+      "team_id": "10010",
+      "name": "Team WE",
+      "icon": "/assets/team-icons/tencent-10010.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10010.png"
+    },
+    {
+      "team_id": "10008",
+      "name": "DYG",
+      "icon": "/assets/team-icons/tencent-10008.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10008.png"
+    },
+    {
+      "team_id": "10008",
+      "name": "DYG.JC",
+      "icon": "/assets/team-icons/tencent-10008.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10008.png"
+    },
+    {
+      "team_id": "10003",
+      "name": "WB.TS",
+      "icon": "/assets/team-icons/tencent-10003.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10003.png"
+    },
+    {
+      "team_id": "10011",
+      "name": "KING-ZONE DragonX",
+      "icon": "/assets/team-icons/tencent-10011.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10011.png"
+    },
+    {
+      "team_id": "10014",
+      "name": "Crown Watcher",
+      "icon": "/assets/team-icons/tencent-10014.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10014.png"
+    },
+    {
+      "team_id": "10012",
+      "name": "ROX Phoenix",
+      "icon": "/assets/team-icons/tencent-10012.png",
+      "source": "腾讯王者荣耀赛事资料库 team 图标接口；该名称对应的战队档案 ID 与此图标一致",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10012.png"
+    },
+    {
+      "team_id": "10003",
+      "name": "TS",
+      "icon": "/assets/team-icons/ts-gaming-2018.png",
+      "source": "2018 TS 豚首官博队标公告截图，新浪新闻报道中嵌入原图；裁取队标并去白底",
+      "source_url": "https://k.sina.cn/article_6517849549_1847e7dcd001009cs0.html"
+    },
+    {
+      "team_id": "10003",
+      "name": "TS Gaming",
+      "icon": "/assets/team-icons/ts-gaming-2018.png",
+      "source": "2018 TS 豚首官博队标公告截图，新浪新闻报道中嵌入原图；裁取队标并去白底",
+      "source_url": "https://k.sina.cn/article_6517849549_1847e7dcd001009cs0.html"
+    },
+    {
+      "team_id": "10019",
+      "name": "Topsports Gaming",
+      "icon": "/assets/team-icons/tencent-10019.png",
+      "source": "腾讯王者荣耀赛事资料库 TOPM 战队图标接口；与历史战队档案 ID 对应",
+      "source_url": "https://res.edata.qq.com/sgame/static/images/team/10019.png"
+    },
+    {
+      "team_id": "10005",
+      "name": "KS.YTG",
+      "icon": "/assets/team-icons/17173-2018-ytg.png",
+      "source": "KS 收购 YTG 后的历史名称；使用同一 YTG 战队的同期队标。Kuaishou/YTG 更名背景见经济观察网报道",
+      "source_url": "https://www.eeo.com.cn/2020/0824/403494.shtml"
+    },
+    {
+      "team_id": "10001",
+      "name": "QG Happy",
+      "icon": "/assets/team-icons/17173-2018-qg.png",
+      "source": "17173 2018 KPL 春季赛专题的 QG Happy 原始队标；补充空格拼写，覆盖该历史显示名的通用现队标",
+      "source_url": "https://news.17173.com/z/pvp/zt/2018kplzjs.shtml"
+    },
+    {
+      "team_id": "L:Asgard Xiange",
+      "name": "AsGard Xiange",
+      "icon": "/assets/team-icons/asgard-xiange-2016-white.png",
+      "source": "2016-09-14 18183《AS仙阁俱乐部战队介绍》中的“战队LOGO”原图，去除黑色底并保留白色图形",
+      "source_url": "https://www.18183.com/yxzjol/201609/696571.html"
+    },
+    {
+      "team_id": "L:Asgard Xiange",
+      "name": "Asgard Xiange",
+      "icon": "/assets/team-icons/asgard-xiange-2016-white.png",
+      "source": "2016-09-14 18183《AS仙阁俱乐部战队介绍》中的“战队LOGO”原图，去除黑色底并保留白色图形",
+      "source_url": "https://www.18183.com/yxzjol/201609/696571.html"
+    },
+    {
+      "team_id": "L:Asgard Xiange",
+      "name": "AS仙阁",
+      "icon": "/assets/team-icons/asgard-xiange-2016-white.png",
+      "source": "2016-09-14 18183《AS仙阁俱乐部战队介绍》中的“战队LOGO”原图，去除黑色底并保留白色图形",
+      "source_url": "https://www.18183.com/yxzjol/201609/696571.html"
+    },
+    {
+      "team_id": "L:Asgard Xiange",
+      "name": "AS仙閣",
+      "icon": "/assets/team-icons/asgard-xiange-2016-white.png",
+      "source": "2016-09-14 18183《AS仙阁俱乐部战队介绍》中的“战队LOGO”原图，去除黑色底并保留白色图形",
+      "source_url": "https://www.18183.com/yxzjol/201609/696571.html"
+    },
+    {
+      "team_id": "L:Energy Pacemaker",
+      "name": "EP",
+      "icon": "/assets/team-icons/energy-pacemaker.png",
+      "source": "Liquipedia 2017 王者冠军杯参赛队资料中的 Energy Pacemaker 队标；EP 为同一赛事中该队的缩写。",
+      "source_url": "https://liquipedia.net/commons/images/e/e3/Energy_Pacemaker_allmode.png",
+      "source_page": "https://liquipedia.net/honorofkings/Honor_of_Kings_Champion_Cup/2017",
+      "note": "逐局记录中的队名为 EP，映射到本站同一赛事的 Energy Pacemaker 档案队标。"
+    },
+    {
+      "team_id": "L:Star Club",
+      "name": "SC",
+      "icon": "/assets/team-icons/star-club.png",
+      "source": "Liquipedia 2017 KPL 参赛队资料中的 Star Club 队标；SC 为该队在赛程中的缩写。",
+      "source_url": "https://liquipedia.net/commons/images/9/90/Star_Club.png",
+      "source_page": "https://liquipedia.net/honorofkings/King_Pro_League/2016/Fall",
+      "note": "逐局记录中的队名为 SC，映射到本站同一队伍档案的 Star Club 队标。"
+    },
+    {
+      "team_id": "L:SuperViper",
+      "name": "sViper",
+      "icon": "/assets/team-icons/superviper.png",
+      "source": "Liquipedia SuperViper 队伍资料中的队标；sViper 为同一战队的赛程显示名。",
+      "source_url": "https://liquipedia.net/commons/images/d/d5/SuperViper_allmode.png",
+      "source_page": "https://liquipedia.net/honorofkings/King_Pro_League/2016/Fall",
+      "note": "按 Liquipedia 赛程中 sViper 与 SuperViper 的一致队伍身份映射。"
+    },
+    {
+      "team_id": "L:WeFun",
+      "name": "WF",
+      "icon": "/assets/team-icons/wefun.png",
+      "source": "Liquipedia WeFun 队伍资料中的队标；WF 为同一战队的赛程缩写。",
+      "source_url": "https://liquipedia.net/commons/images/5/56/WeFun_allmode.png",
+      "source_page": "https://liquipedia.net/honorofkings/King_Pro_League/2016/Fall",
+      "note": "截图里的 WF 是 WeFun 的缩写，映射到同一队伍档案的 WeFun 队标。"
+    },
+    {
+      "team_id": "10007",
+      "name": "Hero JiuJing",
+      "icon": "/assets/team-icons/hero-jiujing-2018.png",
+      "source": "Liquipedia Hero JiuJing 2018.png（队伍资料页历史/队标图）",
+      "source_url": "https://liquipedia.net/commons/images/d/d4/Hero_JiuJing_2018.png",
+      "source_page": "https://liquipedia.net/honorofkings/Hero_JiuJing",
+      "note": "Liquipedia Hero JiuJing 队伍页历史 Logo 图库明确标注为 2018 年 2 月 25 日前的原队标。"
+    },
+    {
+      "team_id": "10020",
+      "name": "ViCi Gaming",
+      "icon": "/assets/team-icons/vici-gaming-2017.png",
+      "source": "Liquipedia VICI Gaming notext.png（队伍资料页历史/队标图）",
+      "source_url": "https://liquipedia.net/commons/images/c/ce/VICI_Gaming_allmode.png",
+      "source_page": "https://liquipedia.net/honorofkings/ViCi_Gaming",
+      "note": "Liquipedia ViCi Gaming 王者荣耀队伍页的无文字版队标；用作 ViCi Gaming 队名对应的俱乐部标识。"
+    },
+    {
+      "team_id": "10031",
+      "name": "LGD Gaming",
+      "icon": "/assets/team-icons/lgd-gaming-2017.png",
+      "source": "Liquipedia LGD Gaming allmode full.png（队伍资料页历史/队标图）",
+      "source_url": "https://liquipedia.net/commons/images/b/b9/LGD_Gaming_allmode_full.png",
+      "source_page": "https://liquipedia.net/honorofkings/LGD_NBW",
+      "note": "Liquipedia LGD NBW 队伍页将该标识标注为 LGD Gaming 原队标（2020-01-08 前），覆盖 2017 历史队名时期。"
+    },
+    {
+      "team_id": "10016",
+      "name": "佛山DRG.GK",
+      "icon": "/assets/team-icons/foshan-drg-gk.png",
+      "source": "沿用本站已收录的佛山DRG.GK同期队标"
+    }
+  ]
+}
